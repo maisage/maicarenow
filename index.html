@@ -26,6 +26,10 @@
       border-radius: 1.25rem;
       text-align: center;
     }
+    .panel-link { display: block; height: 100%; color: inherit; text-decoration: none; }
+    .panel-link:hover h2, .panel-link:focus-visible h2 { text-decoration: underline; }
+    .panel-link:focus-visible { outline: 3px solid #173346; outline-offset: -4px; border-radius: inherit; }
+    .about-link { display: inline-block; margin-top: .8rem; color: #20675e; font-weight: 700; }
     .panel:nth-child(1) { background: #deebfa; color: #083b86; }
     .panel:nth-child(2) { background: #e6f7e7; color: #15582b; }
     .panel:nth-child(3) { background: #eee6f9; color: #522178; }
@@ -72,36 +76,45 @@
       <p class="brand">MaiCareNow</p>
       <h1>Helping families prepare before a crisis.</h1>
       <p class="intro">MaiCareNow helps families understand their needs, resources and costs, develop a practical plan, and put the right support in place.</p>
+      <a class="about-link" href="about-mai.html">About MaiCareNow</a>
     </header>
 
     <div class="panels">
       <section class="panel">
-        <div class="panel-art" aria-hidden="true"></div>
-        <div class="panel-copy">
-          <h2>Start with what you have</h2>
-          <p>Daily routines, insurance, medications, and support.</p>
-        </div>
+        <a class="panel-link" href="start-with-what-you-have.html">
+          <div class="panel-art" aria-hidden="true"></div>
+          <div class="panel-copy">
+            <h2>Start with what you have</h2>
+            <p>Daily routines, insurance, medications, and support.</p>
+          </div>
+        </a>
       </section>
       <section class="panel">
-        <div class="panel-art" aria-hidden="true"></div>
-        <div class="panel-copy">
-          <h2>Clarify who decides</h2>
-          <p>Who has authority and who can commit to helping.</p>
-        </div>
+        <a class="panel-link" href="clarify-who-decides.html">
+          <div class="panel-art" aria-hidden="true"></div>
+          <div class="panel-copy">
+            <h2>Clarify who decides</h2>
+            <p>Who has authority and who can commit to helping.</p>
+          </div>
+        </a>
       </section>
       <section class="panel">
-        <div class="panel-art" aria-hidden="true"></div>
-        <div class="panel-copy">
-          <h2>Plan in stages</h2>
-          <p>What to do now, what can wait, and when to act.</p>
-        </div>
+        <a class="panel-link" href="plan-in-stages.html">
+          <div class="panel-art" aria-hidden="true"></div>
+          <div class="panel-copy">
+            <h2>Plan in stages</h2>
+            <p>What to do now, what can wait, and when to act.</p>
+          </div>
+        </a>
       </section>
       <section class="panel">
-        <div class="panel-art" aria-hidden="true"></div>
-        <div class="panel-copy">
-          <h2>Review and update</h2>
-          <p>Keep your plan current as life changes.</p>
-        </div>
+        <a class="panel-link" href="review-and-update.html">
+          <div class="panel-art" aria-hidden="true"></div>
+          <div class="panel-copy">
+            <h2>Review and update</h2>
+            <p>Keep your plan current as life changes.</p>
+          </div>
+        </a>
       </section>
     </div>
 

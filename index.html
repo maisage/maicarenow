@@ -2,139 +2,86 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="MaiCareNow helps families make clearer healthcare decisions with trusted guidance, practical resources, and personalized support.">
-  <meta name="theme-color" content="#ffffff">
-  <title>MaiCareNow | Healthcare decisions made clearer</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MaiCareNow helps families understand their needs, resources and costs, develop a practical plan, and put the right support in place.">
+  <meta name="theme-color" content="#fffdf8">
+  <title>MaiCareNow | Helping families prepare before a crisis</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fffdf8;
+      color: #173346;
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+    main { width: min(65rem, 100% - 2rem); margin-inline: auto; padding: clamp(2rem, 5vw, 4rem) 0; }
+    header, footer { text-align: center; }
+    .brand { margin: 0; color: #20675e; font-size: 1.25rem; font-weight: 750; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.15; }
+    h1 { max-width: 20ch; margin: .65rem auto 1rem; font-size: clamp(2.25rem, 6vw, 4rem); }
+    .intro { max-width: 54ch; margin: 0 auto; font-size: clamp(1rem, 2vw, 1.2rem); }
+    .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 2rem; }
+    .panel { padding: clamp(1.25rem, 4vw, 2rem); border: 1px solid #17334624; border-radius: 1.25rem; }
+    .understand { background: #e6f2ee; }
+    .plan { background: #faecdf; }
+    .prepare { background: #edf0fa; }
+    .adapt { background: #f8f0d8; }
+    h2 { margin: 0; font-size: clamp(1.65rem, 3.5vw, 2.1rem); }
+    .panel p { margin: .6rem 0 0; }
+    .panel .summary { font-weight: 650; }
+    footer p { margin: 0 auto 1rem; }
+    .contact {
+      display: inline-block;
+      padding: .65rem 1.4rem;
+      border-radius: 2rem;
+      background: #20675e;
+      color: white;
+      font-weight: 700;
+    }
+    .contact:hover { background: #174d46; }
+    .contact:focus-visible { outline: 3px solid #173346; outline-offset: 4px; }
+    .tagline { margin-top: 1.1rem; color: #365463; }
+    @media (max-width: 36rem) {
+      .panels { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
-<body data-page="home">
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+<body>
+  <main>
+    <header>
+      <p class="brand">MaiCareNow</p>
+      <h1>Helping families prepare before a crisis.</h1>
+      <p class="intro">MaiCareNow helps families understand their needs, resources and costs, develop a practical plan, and put the right support in place.</p>
+    </header>
 
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="MaiCareNow home">
-        <span class="brand-mark" aria-hidden="true">♡</span>
-
-        <span class="brand-copy">
-          <span class="brand-name">
-            <span class="brand-mai">Mai</span><span class="brand-care">Care</span><span class="brand-now">Now</span>
-          </span>
-
-          <span class="brand-tagline">
-            Your trusted guide through life’s healthcare decisions.
-          </span>
-        </span>
-      </a>
-
-      <button
-        class="menu-toggle"
-        type="button"
-        aria-expanded="false"
-        aria-controls="primary-navigation">
-        <span class="menu-label">Menu</span>
-        <span class="menu-icon" aria-hidden="true"></span>
-      </button>
-
-      <nav id="primary-navigation" class="primary-nav" aria-label="Primary navigation">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="how-it-works.html">How It Works</a>
-        <a href="lower-prescription-costs.html">Lower Rx Costs</a>
-        <a href="resources.html">Resources</a>
-        <a href="about-mai.html">About Us</a>
-      </nav>
+    <div class="panels">
+      <section class="panel understand">
+        <h2>Understand</h2>
+        <p class="summary">Needs, resources and costs</p>
+        <p>Get clear on what your family needs, what resources you have, and what care could cost over time.</p>
+      </section>
+      <section class="panel plan">
+        <h2>Plan</h2>
+        <p class="summary">Priorities and practical solutions</p>
+        <p>Decide what needs attention first and choose steps that fit your family’s budget and circumstances.</p>
+      </section>
+      <section class="panel prepare">
+        <h2>Prepare</h2>
+        <p class="summary">People, services and technology</p>
+        <p>Clarify who has authority and who can commit to helping. Put the right services and tools in place.</p>
+      </section>
+      <section class="panel adapt">
+        <h2>Adapt</h2>
+        <p class="summary">Ongoing support as life changes</p>
+        <p>Revisit the plan as care needs, costs, and what each person can take on change.</p>
+      </section>
     </div>
-  </header>
 
-  <main id="main-content">
-    <section class="homepage-visual" aria-label="MaiCareNow services">
-      <div class="homepage-art">
-        <img
-          src="assets/homepage.png"
-          alt="MaiCareNow welcome illustration showing Mai, a family, and eight ways MaiCareNow can help."
-          width="1536"
-          height="1024"
-          fetchpriority="high">
-
-        <!-- Hero buttons -->
-        <a
-          class="hotspot hero-start"
-          href="start-here.html"
-          aria-label="Get started today"></a>
-
-        <a
-          class="hotspot hero-how"
-          href="how-it-works.html"
-          aria-label="See how MaiCareNow works"></a>
-
-        <!-- Service cards -->
-        <a
-          class="hotspot card-story"
-          href="start-here.html"
-          aria-label="Your Story Starts Here"></a>
-
-        <a
-          class="hotspot card-how"
-          href="how-it-works.html"
-          aria-label="How It Works"></a>
-
-        <a
-          class="hotspot card-rx"
-          href="lower-prescription-costs.html"
-          aria-label="Lower Prescription Costs"></a>
-
-        <a
-          class="hotspot card-independent"
-          href="independent-living.html"
-          aria-label="Independent Living and Technology"></a>
-
-        <a
-          class="hotspot card-care"
-          href="care-reports.html"
-          aria-label="Care Reports and Guidance"></a>
-
-        <a
-          class="hotspot card-resources"
-          href="resources.html"
-          aria-label="Resources You Can Trust"></a>
-
-        <a
-          class="hotspot card-about"
-          href="about-mai.html"
-          aria-label="About MaiCareNow"></a>
-
-        <a
-          class="hotspot card-contact"
-          href="contact.html"
-          aria-label="Get Support and Contact Us"></a>
-      </div>
-
-      <noscript>
-        <div class="fallback-links" aria-label="MaiCareNow page links">
-          <a href="start-here.html">Start Your Story</a>
-          <a href="how-it-works.html">How It Works</a>
-          <a href="lower-prescription-costs.html">Lower Prescription Costs</a>
-          <a href="independent-living.html">Independent Living &amp; Technology</a>
-          <a href="care-reports.html">Care Reports &amp; Guidance</a>
-          <a href="resources.html">Resources</a>
-          <a href="about-mai.html">About Us</a>
-          <a href="contact.html">Contact</a>
-        </div>
-      </noscript>
-    </section>
+    <footer>
+      <p>Because having a plan and being prepared are two different things.</p>
+      <a class="contact" href="mailto:mai@maicarenow.com">Contact MaiCareNow</a>
+      <p class="tagline">Guidance. Clarity. Support.</p>
+    </footer>
   </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <p>© 2026 MaiCareNow. All rights reserved.</p>
-
-      <nav aria-label="Footer navigation">
-        <a href="privacy.html">Privacy</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </div>
-  </footer>
-
-  <script src="js/site.js"></script>
 </body>
 </html>

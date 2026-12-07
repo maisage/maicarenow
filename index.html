@@ -21,14 +21,34 @@
     h1 { max-width: 20ch; margin: .65rem auto 1rem; font-size: clamp(2.25rem, 6vw, 4rem); }
     .intro { max-width: 54ch; margin: 0 auto; font-size: clamp(1rem, 2vw, 1.2rem); }
     .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 2rem; }
-    .panel { padding: clamp(1.25rem, 4vw, 2rem); border: 1px solid #17334624; border-radius: 1.25rem; }
-    .understand { background: #e6f2ee; }
-    .plan { background: #faecdf; }
-    .prepare { background: #edf0fa; }
-    .adapt { background: #f8f0d8; }
-    h2 { margin: 0; font-size: clamp(1.65rem, 3.5vw, 2.1rem); }
-    .panel p { margin: .6rem 0 0; }
-    .panel .summary { font-weight: 650; }
+    .panel {
+      overflow: hidden;
+      border-radius: 1.25rem;
+      text-align: center;
+    }
+    .panel:nth-child(1) { background: #deebfa; color: #083b86; }
+    .panel:nth-child(2) { background: #e6f7e7; color: #15582b; }
+    .panel:nth-child(3) { background: #eee6f9; color: #522178; }
+    .panel:nth-child(4) { background: #fceee0; color: #a93510; }
+    .panel-art {
+      aspect-ratio: 600 / 395;
+      background: url("assets/four-steps-to-care-planning.webp") no-repeat;
+      background-size: 209% auto;
+    }
+    .panel:nth-child(1) .panel-art { background-position: 3% 2.45%; }
+    .panel:nth-child(2) .panel-art { background-position: 97.25% 2.45%; }
+    .panel:nth-child(3) .panel-art { background-position: 3% 74.62%; }
+    .panel:nth-child(4) .panel-art { background-position: 97.25% 74.62%; }
+    .panel-copy { padding: 1.15rem 1rem 1.4rem; }
+    h2 { margin: 0; font-size: clamp(1.55rem, 3.4vw, 2.1rem); }
+    .panel p { max-width: 32ch; margin: .6rem auto 0; color: #173346; }
+    .contact-group {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: .75rem;
+    }
+    .portrait { display: block; width: 3.5rem; height: 3.5rem; border-radius: 50%; }
     footer p { margin: 0 auto 1rem; }
     .contact {
       display: inline-block;
@@ -55,31 +75,42 @@
     </header>
 
     <div class="panels">
-      <section class="panel understand">
-        <h2>Understand</h2>
-        <p class="summary">Needs, resources and costs</p>
-        <p>Get clear on what your family needs, what resources you have, and what care could cost over time.</p>
+      <section class="panel">
+        <div class="panel-art" aria-hidden="true"></div>
+        <div class="panel-copy">
+          <h2>Start with what you have</h2>
+          <p>Daily routines, insurance, medications, and support.</p>
+        </div>
       </section>
-      <section class="panel plan">
-        <h2>Plan</h2>
-        <p class="summary">Priorities and practical solutions</p>
-        <p>Decide what needs attention first and choose steps that fit your family’s budget and circumstances.</p>
+      <section class="panel">
+        <div class="panel-art" aria-hidden="true"></div>
+        <div class="panel-copy">
+          <h2>Clarify who decides</h2>
+          <p>Who has authority and who can commit to helping.</p>
+        </div>
       </section>
-      <section class="panel prepare">
-        <h2>Prepare</h2>
-        <p class="summary">People, services and technology</p>
-        <p>Clarify who has authority and who can commit to helping. Put the right services and tools in place.</p>
+      <section class="panel">
+        <div class="panel-art" aria-hidden="true"></div>
+        <div class="panel-copy">
+          <h2>Plan in stages</h2>
+          <p>What to do now, what can wait, and when to act.</p>
+        </div>
       </section>
-      <section class="panel adapt">
-        <h2>Adapt</h2>
-        <p class="summary">Ongoing support as life changes</p>
-        <p>Revisit the plan as care needs, costs, and what each person can take on change.</p>
+      <section class="panel">
+        <div class="panel-art" aria-hidden="true"></div>
+        <div class="panel-copy">
+          <h2>Review and update</h2>
+          <p>Keep your plan current as life changes.</p>
+        </div>
       </section>
     </div>
 
     <footer>
       <p>Because having a plan and being prepared are two different things.</p>
-      <a class="contact" href="mailto:mai@maicarenow.com">Contact MaiCareNow</a>
+      <div class="contact-group">
+        <img class="portrait" src="assets/maicarenow-warm-portrait.webp" alt="Mai" width="56" height="56">
+        <a class="contact" href="mailto:mai@maicarenow.com">Contact MaiCareNow</a>
+      </div>
       <p class="tagline">Guidance. Clarity. Support.</p>
     </footer>
   </main>

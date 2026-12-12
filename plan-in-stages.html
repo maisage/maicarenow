@@ -6,26 +6,80 @@
   <meta name="description" content="Turn your priorities into steps your family can take at a pace it can manage.">
   <title>Plan in stages | MaiCareNow</title>
   <link rel="stylesheet" href="care-planning.css">
+  <style>
+    .plan-page { width: min(76rem, calc(100% - 2rem)); }
+    .plan-copy { max-width: 44rem; margin-inline: auto; }
+    .roadmap { margin: clamp(2rem, 5vw, 3.5rem) 0; }
+    .roadmap figure { margin: 1.25rem 0; }
+    .roadmap figure a { display: block; border-radius: .9rem; }
+    .roadmap img { display: block; width: 100%; height: auto; border: 1px solid #d9d1c2; border-radius: .9rem; }
+    .roadmap figcaption { margin-top: .55rem; font-size: .95rem; }
+    .roadmap details { padding: .8rem 1rem; border: 1px solid #cadbd3; border-radius: .75rem; background: #edf5ee; }
+    .roadmap summary { cursor: pointer; color: #20675e; font-weight: 700; }
+    .roadmap summary:focus-visible { outline: 3px solid #173346; outline-offset: 4px; }
+    .roadmap h3 { margin-bottom: .35rem; }
+    .roadmap ol, .roadmap ul { margin-top: 0; padding-left: 1.45rem; }
+  </style>
 </head>
 <body>
-  <main>
-    <a href="index.html">Back to MaiCareNow home</a>
-    <h1>Plan in stages</h1>
-    <p class="intro">Turn your priorities into steps your family can take at a pace it can manage.</p>
-    <h2>Where to begin</h2>
-    <ul>
-      <li>Choose which needs deserve attention first and assign each action to someone.</li>
-      <li>List what can wait, what each option may cost, and what your family can afford.</li>
-      <li>Agree on what would trigger the next step, such as a change in mobility or a helper becoming unavailable.</li>
-    </ul>
-    <section class="outcome">
-      <h2>What you’ll have</h2>
-      <p>A practical roadmap that shows what to do now, what can wait, and when to act.</p>
+  <main class="plan-page">
+    <div class="plan-copy">
+      <a href="index.html">Back to MaiCareNow home</a>
+      <h1>Plan in stages</h1>
+      <p class="intro">Turn your priorities into steps your family can take at a pace it can manage.</p>
+      <h2>Where to begin</h2>
+      <ul>
+        <li>Choose which needs deserve attention first and assign each action to someone.</li>
+        <li>List what can wait, what each option may cost, and what your family can afford.</li>
+        <li>Agree on what would trigger the next step, such as a change in mobility or a helper becoming unavailable.</li>
+      </ul>
+    </div>
+
+    <section class="roadmap" aria-labelledby="roadmap-title">
+      <div class="plan-copy">
+        <h2 id="roadmap-title">Example roadmap for a couple planning ahead</h2>
+        <p>The main road shows how support needs might change. The frontage road gives you checkpoints for deciding whether to stay at home, move closer to family, or consider a care facility. Revisit those decisions whenever health, available help, or costs change.</p>
+        <p>The percentages are illustrative planning markers. Start where your family is today and revisit the plan as your needs change.</p>
+      </div>
+      <figure>
+        <a href="assets/maicarenow-family-care-roadmap.webp">
+          <img src="assets/maicarenow-family-care-roadmap.webp" width="1920" height="1620" alt="Example family care roadmap with seven care stages and a parallel road with five decision checkpoints.">
+        </a>
+        <figcaption class="plan-copy"><a href="assets/maicarenow-family-care-roadmap.webp">Open the full-size roadmap</a></figcaption>
+      </figure>
+      <details class="plan-copy">
+        <summary>Read the stages and decision checkpoints</summary>
+        <h3>The main road</h3>
+        <ol>
+          <li><strong>Before 65 — Retirement choices.</strong> Compare Social Security claiming ages and survivor income. Check Medicare timing and job-based coverage. Estimate care costs and savings.</li>
+          <li><strong>At 65 — Medicare decisions.</strong> Confirm enrollment and how job coverage works with Medicare. Compare Original Medicare with Part D and optional Medigap, or Medicare Advantage.</li>
+          <li><strong>Still mobile — Light help.</strong> Record routines, preferences, and contacts. Review decision-making documents. Arrange occasional help with rides or errands.</li>
+          <li><strong>25% support — Regular help.</strong> Set up help with groceries, rides, or chores. Name a regular helper and a backup. Track out-of-pocket costs.</li>
+          <li><strong>50% support — Daily help.</strong> Plan help with meals, dressing, or bathing as needed. Schedule family and paid help. Review home setup and update the budget.</li>
+          <li><strong>75% support — Extensive help.</strong> Plan daytime and overnight coverage. Ask the care team about safe transfers and helper training. Compare care settings and plan breaks for the partner.</li>
+          <li><strong>100% support — Full mobility help.</strong> One partner can no longer get around independently. Plan transfer help and compare care settings with the care team. Protect the other partner’s health and finances.</li>
+        </ol>
+        <h3>The frontage road</h3>
+        <ul>
+          <li><strong>Assess — Get an evaluation.</strong> Ask the care team to assess changes in mobility, memory, or daily tasks. Ask what help is needed and when to reassess.</li>
+          <li><strong>Option A — Stay at home.</strong> Can home changes, equipment, and scheduled help meet daily needs? Who covers nights or gaps, and can they keep it up?</li>
+          <li><strong>Option B — Move near family.</strong> Who can reliably help, and with what? Check housing, access to care, moving costs, and what the move means for both partners.</li>
+          <li><strong>Option C — Consider a facility.</strong> What level of support does the care team recommend? Compare staffing, services, total cost, and proximity to family.</li>
+          <li><strong>Budget — Check affordability.</strong> Compare monthly out-of-pocket costs with income and savings. Check how long funds may last and what benefits or assistance may apply.</li>
+        </ul>
+      </details>
     </section>
-    <nav aria-label="Care planning links">
-      <a href="review-and-update.html">Next step · Review and update</a>
-      <a href="mailto:mai@maicarenow.com">Contact MaiCareNow</a>
-    </nav>
+
+    <div class="plan-copy">
+      <section class="outcome">
+        <h2>What you’ll have</h2>
+        <p>A roadmap for your own family with what to do now, what can wait, who will take each step, and when to revisit the decision.</p>
+      </section>
+      <nav aria-label="Care planning links">
+        <a href="review-and-update.html">Next step · Review and update</a>
+        <a href="mailto:mai@maicarenow.com">Contact MaiCareNow</a>
+      </nav>
+    </div>
   </main>
 </body>
 </html>

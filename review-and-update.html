@@ -9,6 +9,7 @@
   <style>
     .review-page { width: min(64rem, calc(100% - 2rem)); }
     .review-copy { max-width: 44rem; margin-inline: auto; }
+    .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
     .review-roadmap { margin: clamp(1.5rem, 4vw, 2.5rem) 0; }
     .review-roadmap img { display: block; width: 100%; height: auto; border: 1px solid #d9d1c2; border-radius: .9rem; }
     .review-roadmap figcaption { margin-top: .55rem; font-size: .95rem; }
@@ -18,8 +19,7 @@
   <main class="review-page">
     <header class="review-copy">
       <a href="index.html">Back to MaiCareNow home</a>
-      <h1>Review and update</h1>
-      <p class="intro">Keep your care plan working as needs, costs, and the people available to help change.</p>
+      <h1 class="visually-hidden">Review and update</h1>
     </header>
 
     <figure class="review-roadmap">

@@ -23,6 +23,25 @@
     @media (max-width: 36rem) {
       .service-grid { grid-template-columns: 1fr; }
     }
+    .care-log { margin-block: 2rem 3rem; padding: clamp(1rem, 4vw, 2rem); border: 1px solid #ded5c5; border-radius: 1.15rem; background: #fffaf0; }
+    .care-log h2 { margin: 0; }
+    .care-log > p { margin: .5rem 0 1rem; }
+    .log-visit, .log-sharing { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: baseline; padding: .7rem 1rem; border-radius: .65rem; background: #f1eadc; }
+    .log-example, .log-card dt, .log-sharing dt { color: #20675e; font-size: .9rem; font-weight: 750; }
+    .log-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 1rem; }
+    .log-card { padding: clamp(.9rem, 3vw, 1.35rem); border: 1px solid #c4d9cb; border-radius: .85rem; background: #e8f3ed; }
+    .log-card h3 { margin: 0; font: bold 1.35rem/1.2 Georgia, serif; }
+    .log-handoff { border-color: #e6cec1; background: #f8e9de; }
+    .log-card-header { display: flex; justify-content: space-between; gap: .5rem; align-items: center; padding-bottom: .7rem; border-bottom: 1px solid #d5d7cd; }
+    .log-status { padding: .15rem .6rem; border-radius: 1rem; background: #f2d89e; color: #624514; font-size: .85rem; font-weight: 750; }
+    .log-card dl { margin: .8rem 0 0; }
+    .log-card dd, .log-sharing dd { margin: .15rem 0 0; }
+    .log-note > div + div { margin-top: .8rem; }
+    .log-assignments { display: grid; grid-template-columns: 1fr 1fr 1.4fr; gap: .5rem; }
+    .log-sharing { background: #e8f0f5; margin: 0; }
+    @media (max-width: 41rem) {
+      .log-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -37,6 +56,57 @@
         alt="Illustrated loop for reviewing a family care plan, with a shortcut to review sooner when circumstances change.">
       <figcaption class="review-copy"><a href="assets/maicarenow-review-roadmap.webp">Open the full-size roadmap</a></figcaption>
     </figure>
+
+    <section class="care-log" aria-labelledby="care-log-title">
+      <h2 id="care-log-title">Family Care Log</h2>
+      <p>What happened during the visit, and what the next person needs to know.</p>
+      <div class="log-visit">
+        <strong class="log-example">Fictional example</strong>
+        <span>Tuesday, March 9, 2:00–2:15 p.m.</span>
+        <span>In-person check-in with Mai</span>
+      </div>
+
+      <div class="log-grid">
+        <section class="log-card" aria-labelledby="visit-note-title">
+          <div class="log-card-header"><h3 id="visit-note-title">Visit note</h3></div>
+          <dl class="log-note">
+            <div>
+              <dt>What Eleanor shared</dt>
+              <dd>“My ride for Thursday was canceled. Could Lisa help me find another one?”</dd>
+            </div>
+            <div>
+              <dt>What Mai did</dt>
+              <dd>Mai passed the ride request to Lisa and Sam.</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="log-card log-handoff" aria-labelledby="handoff-title">
+          <div class="log-card-header">
+            <h3 id="handoff-title">Handoff</h3>
+            <span class="log-status">Open</span>
+          </div>
+          <dl>
+            <dt>Next action</dt>
+            <dd><strong>Confirm Thursday’s ride.</strong></dd>
+          </dl>
+          <dl class="log-assignments">
+            <div><dt>Lead</dt><dd>Lisa</dd></div>
+            <div><dt>Backup</dt><dd>Sam</dd></div>
+            <div><dt>Due</dt><dd>Wednesday by noon</dd></div>
+          </dl>
+          <dl>
+            <dt>Close the loop</dt>
+            <dd>Lisa will mark it complete once booked or call Sam if she needs backup.</dd>
+          </dl>
+        </section>
+      </div>
+
+      <dl class="log-sharing">
+        <div><dt>Shared with</dt><dd>Lisa and Sam, with Eleanor’s permission.</dd></div>
+        <div><dt>Next scheduled check-in</dt><dd>Tuesday, March 16 at 2:00 p.m.</dd></div>
+      </dl>
+    </section>
 
     <div class="review-copy">
       <h2>Use this roadmap at your next check-in</h2>

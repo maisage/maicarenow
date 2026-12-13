@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Keep the plan useful as care needs, costs, and family availability change.">
-  <title>Review and update | MaiCareNow</title>
+  <meta name="description" content="Explore scheduled family updates, in-person check-ins, and roadmap reviews with MaiCareNow.">
+  <title>Monitor, review, and update | MaiCareNow</title>
   <link rel="stylesheet" href="care-planning.css">
   <style>
     .review-page { width: min(64rem, calc(100% - 2rem)); }
@@ -13,13 +13,23 @@
     .review-roadmap { margin: clamp(1.5rem, 4vw, 2.5rem) 0; }
     .review-roadmap img { display: block; width: 100%; height: auto; border: 1px solid #d9d1c2; border-radius: .9rem; }
     .review-roadmap figcaption { margin-top: .55rem; font-size: .95rem; }
+    .follow-up-services { margin-block: 2rem; }
+    .service-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .service-option { padding: 1rem; border: 1px solid #cadbd3; border-radius: .85rem; background: #edf5ee; }
+    .service-option h3 { margin: 0; line-height: 1.3; }
+    .service-option p { margin: .5rem 0 0; }
+    .inquiry-link { display: inline-block; padding: .65rem 1rem; border-radius: 2rem; background: #20675e; color: #fff; }
+    .inquiry-link:hover { background: #174d46; }
+    @media (max-width: 36rem) {
+      .service-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
   <main class="review-page">
     <header class="review-copy">
       <a href="index.html">Back to MaiCareNow home</a>
-      <h1 class="visually-hidden">Review and update</h1>
+      <h1 class="visually-hidden">Monitor, review, and update</h1>
     </header>
 
     <figure class="review-roadmap">
@@ -42,6 +52,35 @@
         <h2>What you’ll have</h2>
         <p>A current plan the family can find and use, with clear follow-up actions and a next review date.</p>
       </section>
+      <section class="follow-up-services" aria-labelledby="follow-up-title">
+        <h2 id="follow-up-title">Check-ins and roadmap reviews</h2>
+        <p>Choose scheduled updates or an in-person visit. Your loved one chooses who receives the updates.</p>
+        <div class="service-grid">
+          <section class="service-option">
+            <h3>Monthly Family Update</h3>
+            <p><strong>$20 per month</strong></p>
+            <p>One written update based on information your loved one or their designated helper shares. A working phone or video connection is needed for remote follow-up.</p>
+          </section>
+          <section class="service-option">
+            <h3>Monthly In-Person Check-In</h3>
+            <p><strong>$80 per month</strong></p>
+            <p>One scheduled 15-minute local visit and a short written update.</p>
+          </section>
+          <section class="service-option">
+            <h3>Weekly In-Person Check-In</h3>
+            <p><strong>$70 per visit with weekly scheduling</strong></p>
+            <p>One scheduled 15-minute local visit each week, with a short written update after each visit. We bill monthly for completed visits: $280 for four or $350 for five.</p>
+          </section>
+          <section class="service-option">
+            <h3>Annual Roadmap Review</h3>
+            <p><strong>$100 when booked</strong></p>
+            <p>One optional 30-minute review with Mai and a written update to your existing roadmap.</p>
+          </section>
+        </div>
+        <p>Check-ins are scheduled, non-medical social visits. Before the first visit, we agree on whom to contact if no one answers. In-person availability depends on your location.</p>
+        <a class="inquiry-link" href="mailto:mai@maicarenow.com?subject=MaiCareNow%20check-in%20inquiry">Ask Mai about check-ins</a>
+      </section>
+
       <nav aria-label="Care planning links">
         <a href="index.html">See all four steps</a>
         <a href="mailto:mai@maicarenow.com">Contact MaiCareNow</a>

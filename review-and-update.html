@@ -6,26 +6,47 @@
   <meta name="description" content="Keep the plan useful as care needs, costs, and family availability change.">
   <title>Review and update | MaiCareNow</title>
   <link rel="stylesheet" href="care-planning.css">
+  <style>
+    .review-page { width: min(64rem, calc(100% - 2rem)); }
+    .review-copy { max-width: 44rem; margin-inline: auto; }
+    .review-roadmap { margin: clamp(1.5rem, 4vw, 2.5rem) 0; }
+    .review-roadmap img { display: block; width: 100%; height: auto; border: 1px solid #d9d1c2; border-radius: .9rem; }
+    .review-roadmap figcaption { margin-top: .55rem; font-size: .95rem; }
+  </style>
 </head>
 <body>
-  <main>
-    <a href="index.html">Back to MaiCareNow home</a>
-    <h1>Review and update</h1>
-    <p class="intro">Keep the plan useful as care needs, costs, and family availability change.</p>
-    <h2>Where to begin</h2>
-    <ul>
-      <li>Pick a date for the next check-in and agree on changes that should prompt an earlier review.</li>
-      <li>Check whether support is working and whether anyone is taking on more than they can manage.</li>
-      <li>Update responsibilities, contact information, and costs, then share the current plan with the people involved.</li>
-    </ul>
-    <section class="outcome">
-      <h2>What you’ll have</h2>
-      <p>A current plan the family can find and use, with clear follow-up actions and a next review date.</p>
-    </section>
-    <nav aria-label="Care planning links">
-      <a href="index.html">See all four steps</a>
-      <a href="mailto:mai@maicarenow.com">Contact MaiCareNow</a>
-    </nav>
+  <main class="review-page">
+    <header class="review-copy">
+      <a href="index.html">Back to MaiCareNow home</a>
+      <h1>Review and update</h1>
+      <p class="intro">Keep your care plan working as needs, costs, and the people available to help change.</p>
+    </header>
+
+    <figure class="review-roadmap">
+      <img src="assets/maicarenow-review-roadmap.webp" width="1536" height="1024"
+        alt="Illustrated loop for reviewing a family care plan, with a shortcut to review sooner when circumstances change.">
+      <figcaption class="review-copy"><a href="assets/maicarenow-review-roadmap.webp">Open the full-size roadmap</a></figcaption>
+    </figure>
+
+    <div class="review-copy">
+      <h2>Use this roadmap at your next check-in</h2>
+      <ol>
+        <li><strong>Check in.</strong> Ask your loved one what’s working, what’s changed, and what they want to keep or do differently.</li>
+        <li><strong>See what needs attention.</strong> Review whether agreed tasks happened, whether helpers can keep up, and whether costs have changed.</li>
+        <li><strong>Decide what to change.</strong> Write down the next action, who will take it, who can back them up, and when it’s due.</li>
+        <li><strong>Share and follow up.</strong> Share the updated plan with the people your loved one wants involved. Confirm who will check that actions were completed and set the next review date.</li>
+      </ol>
+      <p><strong>Review sooner</strong> if there’s a change in health, a helper becomes unavailable, or costs become harder to manage.</p>
+
+      <section class="outcome">
+        <h2>What you’ll have</h2>
+        <p>A current plan the family can find and use, with clear follow-up actions and a next review date.</p>
+      </section>
+      <nav aria-label="Care planning links">
+        <a href="index.html">See all four steps</a>
+        <a href="mailto:mai@maicarenow.com">Contact MaiCareNow</a>
+      </nav>
+    </div>
   </main>
 </body>
 </html>

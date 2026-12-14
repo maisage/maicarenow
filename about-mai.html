@@ -6,6 +6,27 @@
   <meta name="description" content="I started MaiCareNow to help families prepare for care decisions before a crisis.">
   <title>About MaiCareNow | MaiCareNow</title>
   <link rel="stylesheet" href="care-planning.css">
+  <style>
+    .experience { margin-block: 2rem; padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid #d4e4df; border-radius: 1rem; background: #fff; }
+    .experience-eyebrow { margin: 0 0 .5rem; color: #20675e; font-size: .8rem; font-weight: 750; letter-spacing: .06em; text-transform: uppercase; }
+    .experience h2 { margin-top: 0; }
+    .experience-table { border: 1px solid #d4e4df; border-radius: .75rem; overflow: hidden; margin-block: 1.5rem; }
+    .experience-heading, .experience-row { display: grid; grid-template-columns: minmax(0, 45fr) minmax(0, 55fr); }
+    .experience-heading { background: #20675e; color: white; font-weight: 700; }
+    .experience-heading > div, .experience-row > div { padding: .8rem; overflow-wrap: anywhere; }
+    .experience-row + .experience-row { border-top: 1px solid #d4e4df; }
+    .experience-row:nth-child(odd) { background: #f5faf7; }
+    .experience-row > div:first-child { font-weight: 650; }
+    .experience-quote { margin: 1.5rem 0 0; border-top: 1px solid #d4e4df; padding-top: 1rem; }
+    .experience-quote p { margin: 0 0 .5rem; font: italic 1.25rem/1.5 Georgia, serif; }
+    .experience-quote footer { font-size: .9rem; color: #365463; }
+    @media (max-width: 36rem) {
+      .experience-heading { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+      .experience-row { grid-template-columns: 1fr; padding: .7rem .8rem; }
+      .experience-row > div { padding: .12rem 0; }
+      .experience-row > div:first-child { color: #20675e; }
+    }
+  </style>
 </head>
 <body>
   <main>
@@ -17,6 +38,64 @@
       <h2>Why I started MaiCareNow</h2>
       <p>When my mother, my mother-in-law, and my brother-in-law needed care, I saw how quickly families can be asked to make hard decisions. Who should be consulted? Who can make decisions? Who can actually commit to helping week after week?</p>
       <p>I know firsthand the strain caregiving can place on the person who steps in. They may miss work, lose income, or pay care expenses out of their own retirement savings. They can also carry the mental load of keeping everything together. I started MaiCareNow to help families talk about that burden early and share it where they can.</p>
+    </section>
+
+    <section class="experience" aria-labelledby="experience-title">
+      <p class="experience-eyebrow">The experience behind MaiCareNow</p>
+      <h2 id="experience-title">A Lifetime of Experience. A New Purpose.</h2>
+      <p>For decades, I have helped organizations manage complex operations, assess risks, prepare for emergencies and implement solutions that are safe, reliable and sustainable.</p>
+      <p>Through my own experiences caring for loved ones, I realized that families face many of the same challenges, often without the resources, processes or preparation that businesses have.</p>
+      <p>MaiCareNow brings these proven principles into our personal lives, with kindness, compassion and integrity.</p>
+      <div class="experience-table" role="table" aria-label="Professional experience and benefits for your family">
+        <div class="experience-heading" role="row">
+          <div role="columnheader">My Professional Experience</div>
+          <div role="columnheader">How It Benefits Your Family</div>
+        </div>
+        <div class="experience-row" role="row">
+          <div role="rowheader">Risk and gap assessments</div>
+          <div role="cell">Understand your family's care needs and vulnerabilities</div>
+        </div>
+        <div class="experience-row" role="row">
+          <div role="rowheader">Strategic planning</div>
+          <div role="cell">Develop a personalized care roadmap</div>
+        </div>
+        <div class="experience-row" role="row">
+          <div role="rowheader">Budget and resource planning</div>
+          <div role="cell">Prepare for long-term care costs and available resources</div>
+        </div>
+        <div class="experience-row" role="row">
+          <div role="rowheader">Control room management</div>
+          <div role="cell">Create your MaiCareNow Ready Playbook</div>
+        </div>
+        <div class="experience-row" role="row">
+          <div role="rowheader">Standard operating procedures</div>
+          <div role="cell">Document personalized care instructions</div>
+        </div>
+        <div class="experience-row" role="row">
+          <div role="rowheader">Incident management</div>
+          <div role="cell">Know who to call and what to do in an emergency</div>
+        </div>
+        <div class="experience-row" role="row">
+          <div role="rowheader">Operational handovers</div>
+          <div role="cell">Keep everyone informed through the Family Care Log</div>
+        </div>
+        <div class="experience-row" role="row">
+          <div role="rowheader">Operational readiness</div>
+          <div role="cell">Prepare before a crisis occurs</div>
+        </div>
+        <div class="experience-row" role="row">
+          <div role="rowheader">Automation and technology</div>
+          <div role="cell">Simplify everyday living and promote independence</div>
+        </div>
+        <div class="experience-row" role="row">
+          <div role="rowheader">Continuous improvement</div>
+          <div role="cell">Review and adapt your plan as life changes</div>
+        </div>
+      </div>
+      <blockquote class="experience-quote">
+        <p>Because families deserve the same level of preparation, care and attention that we give our most critical operations.</p>
+        <footer>— Mai, Founder of MaiCareNow</footer>
+      </blockquote>
     </section>
 
     <section>

@@ -1,4 +1,5 @@
-* { box-sizing: border-box; }
+*, *::before, *::after { box-sizing: border-box; }
+:root { --page-gutter: clamp(.75rem, 2.5vw, 1.5rem); }
 body {
   margin: 0;
   background: #fffdf8;
@@ -6,19 +7,26 @@ body {
   font: 1rem/1.65 system-ui, sans-serif;
 }
 main {
-  width: min(44rem, 100% - 2rem);
+  width: min(var(--page-width, 44rem), calc(100% - 2 * var(--page-gutter)));
   margin-inline: auto;
-  padding-block: clamp(2rem, 6vw, 4rem);
+  padding-block: clamp(1.4rem, 5vw, 4rem);
+  overflow-wrap: anywhere;
 }
 h1, h2 { font-family: Georgia, serif; line-height: 1.15; }
-h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); margin-block: 1rem; }
-h2 { font-size: 1.55rem; }
+h1 { font-size: clamp(1.8rem, 5vw, 3.5rem); margin-block: 1rem; }
+h2 { font-size: clamp(1.3rem, 3.25vw, 1.55rem); }
+img { display: block; max-width: 100%; height: auto; }
 a { color: #20675e; font-weight: 700; text-underline-offset: .16em; }
 a:focus-visible { outline: 3px solid #173346; outline-offset: 4px; }
-.intro { font-size: 1.2rem; }
+.intro { font-size: clamp(1.05rem, 2.5vw, 1.2rem); }
 li + li { margin-top: .6rem; }
-.outcome { background: #e6f2ee; border-radius: 1rem; margin-block: 1.5rem; padding: 1.15rem 1.25rem; }
+.outcome { background: #e6f2ee; border-radius: 1rem; margin-block: 1.5rem; padding: clamp(.85rem, 3vw, 1.25rem); }
 .outcome h2, .outcome p { margin: 0; }
 .outcome p { margin-top: .55rem; }
 .portrait { border-radius: 1rem; display: block; max-width: 100%; height: auto; }
 nav { display: flex; flex-wrap: wrap; gap: .65rem 1.5rem; margin-top: 1.5rem; }
+
+@media (max-width: 40rem) {
+  nav { flex-direction: column; align-items: flex-start; }
+  nav a { display: inline-block; padding-block: .3rem; }
+}

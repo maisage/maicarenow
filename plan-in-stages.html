@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Turn your priorities into steps your family can take at a pace it can manage.">
   <title>Plan in stages | MaiCareNow</title>
-  <link rel="stylesheet" href="care-planning.css">
+  <link rel="stylesheet" href="care-planning.css?v=responsive-1">
   <style>
-    .plan-page { width: min(76rem, calc(100% - 2rem)); }
+    .plan-page { --page-width: 76rem; }
     .plan-copy { max-width: 44rem; margin-inline: auto; }
     .roadmap { margin: clamp(2rem, 5vw, 3.5rem) 0; }
     .roadmap figure { margin: 1.25rem 0; }
@@ -88,5 +88,10 @@
       </nav>
     </div>
   </main>
+  <script>
+    if (window.matchMedia("(max-width: 48rem)").matches) {
+      document.querySelector(".roadmap details").open = true;
+    }
+  </script>
 </body>
 </html>

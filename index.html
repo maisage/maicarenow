@@ -14,13 +14,13 @@
       color: #173346;
       font: 1rem/1.6 system-ui, sans-serif;
     }
-    main { width: min(65rem, 100% - 2rem); margin-inline: auto; padding: clamp(2rem, 5vw, 4rem) 0; }
+    main { width: min(65rem, calc(100% - clamp(1.5rem, 5vw, 3rem))); margin-inline: auto; padding: clamp(1.5rem, 5vw, 4rem) 0; }
     header, footer { text-align: center; }
     .brand { margin: 0; color: #20675e; font-size: 1.25rem; font-weight: 750; }
     h1, h2 { font-family: Georgia, serif; line-height: 1.15; }
     h1 { max-width: 34ch; margin: .65rem auto .85rem; font-size: clamp(1.5rem, 3vw, 2rem); text-wrap: balance; }
     .intro { max-width: 54ch; margin: 0 auto; font-size: clamp(1rem, 2vw, 1.2rem); }
-    .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-block: 2rem; }
+    .panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.75rem, 2vw, 1rem); margin-block: clamp(1.25rem, 4vw, 2rem); }
     .panel {
       overflow: hidden;
       border-radius: 1.25rem;
@@ -43,8 +43,8 @@
     .panel:nth-child(2) .panel-art { background-position: 97.25% 2.45%; }
     .panel:nth-child(3) .panel-art { background-position: 3% 74.62%; }
     .panel:nth-child(4) .panel-art { background-position: 97.25% 74.62%; }
-    .panel-copy { padding: 1.15rem 1rem 1.4rem; }
-    h2 { margin: 0; font-size: clamp(1.55rem, 3.4vw, 2.1rem); }
+    .panel-copy { padding: clamp(.8rem, 2.5vw, 1.15rem) clamp(.75rem, 3vw, 1rem); }
+    h2 { margin: 0; font-size: clamp(1.35rem, 3.4vw, 2.1rem); }
     .panel p { max-width: 32ch; margin: .6rem auto 0; color: #173346; }
     .contact-group {
       display: flex;
@@ -71,8 +71,10 @@
     .partnership-link { margin-top: 1.5rem; text-align: center; }
     .partnership-link .contact { background: #52606d; }
     .partnership-link .contact:hover { background: #3e4c59; }
-    @media (max-width: 36rem) {
-      .panels { grid-template-columns: 1fr; }
+    @media (max-width: 40rem) {
+      .panels { grid-template-columns: minmax(0, 1fr); }
+      .contact-group { flex-wrap: wrap; }
+      .contact { max-width: 100%; overflow-wrap: anywhere; }
     }
   </style>
 </head>

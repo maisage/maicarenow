@@ -76,6 +76,9 @@
       .contact-group { flex-wrap: wrap; }
       .contact { max-width: 100%; overflow-wrap: anywhere; }
     }
+    .policy-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 1rem; margin-top: 1rem; }
+    .policy-links a { display: inline-flex; align-items: center; min-height: 2.75rem; color: #20675e; text-underline-offset: .16em; }
+    .policy-links a:focus-visible { outline: 3px solid #173346; outline-offset: 4px; }
     main { padding-bottom: 6rem; }
     .welcome-widget {
       position: fixed;
@@ -120,6 +123,7 @@
     }
     .welcome-panel h2 { font-size: 1.35rem; }
     .welcome-panel p { margin: .45rem 0 .7rem; }
+    .welcome-panel .welcome-privacy { font-size: .85rem; color: #365463; }
     .welcome-panel a {
       display: flex;
       align-items: center;
@@ -196,6 +200,11 @@
     <p class="social-link">
       <a href="https://www.linkedin.com/company/maicarenow/">Follow MaiCareNow on LinkedIn</a>
     </p>
+    <nav class="policy-links" aria-label="Policies and contact">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="mailto:mai@maicarenow.com">Email Mai</a>
+    </nav>
   </main>
   <details class="welcome-widget">
     <summary>
@@ -205,6 +214,7 @@
     <section class="welcome-panel" aria-labelledby="welcome-title">
       <h2 id="welcome-title">Hi, I’m Mai. <span aria-hidden="true">👋</span></h2>
       <p>If you’re figuring out how to help an aging loved one, I’m glad you’re here. Where would you like to start?</p>
+      <p class="welcome-privacy">Please keep your first email general and leave out sensitive personal or medical details.</p>
       <a href="about-mai.html#ready-playbook">Explore the Ready Playbook</a>
       <a href="review-and-update.html#follow-up-title">See check-in options</a>
       <a href="mailto:mai@maicarenow.com">Email Mai</a>

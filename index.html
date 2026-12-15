@@ -76,6 +76,61 @@
       .contact-group { flex-wrap: wrap; }
       .contact { max-width: 100%; overflow-wrap: anywhere; }
     }
+    main { padding-bottom: 6rem; }
+    .welcome-widget {
+      position: fixed;
+      z-index: 2;
+      right: max(.75rem, env(safe-area-inset-right));
+      bottom: calc(.75rem + env(safe-area-inset-bottom, 0px));
+      max-width: calc(100% - max(.75rem, env(safe-area-inset-right)) - max(.75rem, env(safe-area-inset-left)));
+    }
+    .welcome-widget summary {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      min-height: 2.75rem;
+      padding: .55rem .9rem;
+      border-radius: 2rem;
+      background: #20675e;
+      color: #fff;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 .25rem .9rem #17334625;
+      list-style: none;
+    }
+    .welcome-widget summary::-webkit-details-marker { display: none; }
+    .welcome-close, .welcome-widget[open] .welcome-open { display: none; }
+    .welcome-widget[open] .welcome-close { display: inline; }
+    .welcome-widget summary:focus-visible, .welcome-panel a:focus-visible {
+      outline: 3px solid #173346;
+      outline-offset: 3px;
+    }
+    .welcome-panel {
+      position: absolute;
+      right: 0;
+      bottom: calc(100% + .5rem);
+      width: min(21rem, calc(100vw - max(.75rem, env(safe-area-inset-right)) - max(.75rem, env(safe-area-inset-left))));
+      max-height: calc(100dvh - 5.75rem - env(safe-area-inset-bottom, 0px));
+      overflow: auto;
+      padding: 1rem;
+      border: 1px solid #cadbd3;
+      border-radius: 1rem;
+      background: #fffdf8;
+      box-shadow: 0 .4rem 1.4rem #17334625;
+    }
+    .welcome-panel h2 { font-size: 1.35rem; }
+    .welcome-panel p { margin: .45rem 0 .7rem; }
+    .welcome-panel a {
+      display: flex;
+      align-items: center;
+      min-height: 2.75rem;
+      padding: .35rem .65rem;
+      border-radius: .5rem;
+      background: #e8f3ed;
+      color: #173346;
+      font-weight: 700;
+    }
+    .welcome-panel a + a { margin-top: .4rem; }
   </style>
 </head>
 <body>
@@ -142,5 +197,18 @@
       <a href="https://www.linkedin.com/company/maicarenow/">Follow MaiCareNow on LinkedIn</a>
     </p>
   </main>
+  <details class="welcome-widget">
+    <summary>
+      <span class="welcome-open">Need help getting started?</span>
+      <span class="welcome-close">Close welcome panel</span>
+    </summary>
+    <section class="welcome-panel" aria-labelledby="welcome-title">
+      <h2 id="welcome-title">Hi, I’m Mai. <span aria-hidden="true">👋</span></h2>
+      <p>If you’re figuring out how to help an aging loved one, I’m glad you’re here. Where would you like to start?</p>
+      <a href="about-mai.html#ready-playbook">Explore the Ready Playbook</a>
+      <a href="review-and-update.html#follow-up-title">See check-in options</a>
+      <a href="mailto:mai@maicarenow.com">Email Mai</a>
+    </section>
+  </details>
 </body>
 </html>

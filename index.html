@@ -46,6 +46,22 @@
     .panel-copy { padding: clamp(.8rem, 2.5vw, 1.15rem) clamp(.75rem, 3vw, 1rem); }
     h2 { margin: 0; font-size: clamp(1.35rem, 3.4vw, 2.1rem); }
     .panel p { max-width: 32ch; margin: .6rem auto 0; color: #173346; }
+    .memoir {
+      display: block;
+      margin: 0 auto 2rem;
+      padding: clamp(1rem, 3vw, 1.5rem);
+      background: #f6f0e6;
+      border: 1px solid #e1d5c6;
+      border-radius: 1rem;
+      text-align: center;
+      color: inherit;
+      text-decoration: none;
+    }
+    .memoir h2 { color: #20675e; font-size: clamp(1.35rem, 3vw, 1.75rem); }
+    .memoir p { margin: .4rem auto 0; max-width: 45ch; }
+    .memoir span { display: inline-block; margin-top: .6rem; color: #20675e; font-weight: 700; text-decoration: underline; text-underline-offset: .16em; }
+    .memoir:hover h2 { text-decoration: underline; }
+    .memoir:focus-visible { outline: 3px solid #173346; outline-offset: 4px; }
     .contact-group {
       display: flex;
       align-items: center;
@@ -130,6 +146,12 @@
         </a>
       </section>
     </div>
+
+    <a class="memoir" href="my-mom-our-journey.html">
+      <h2>My Mom, Our Journey</h2>
+      <p>A personal story about my mom and the life we shared.</p>
+      <span>Read the introduction</span>
+    </a>
 
     <footer>
       <p>Because having a plan and being prepared are two different things.</p>

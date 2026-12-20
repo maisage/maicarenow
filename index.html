@@ -29,7 +29,9 @@
     .panel-link { display: block; height: 100%; color: inherit; text-decoration: none; }
     .panel-link:hover h2, .panel-link:focus-visible h2 { text-decoration: underline; }
     .panel-link:focus-visible { outline: 3px solid #173346; outline-offset: -4px; border-radius: inherit; }
-    .about-link { display: inline-block; margin-top: .8rem; color: #20675e; font-weight: 700; }
+    .intro-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .15rem 1.25rem; margin-top: .5rem; }
+    .intro-links a { display: inline-flex; align-items: center; min-height: 2.75rem; color: #20675e; font-weight: 700; }
+    .intro-links a:focus-visible { outline: 3px solid #173346; outline-offset: 4px; }
     .panel:nth-child(1) { background: #deebfa; color: #083b86; }
     .panel:nth-child(2) { background: #e6f7e7; color: #15582b; }
     .panel:nth-child(3) { background: #eee6f9; color: #522178; }
@@ -46,22 +48,6 @@
     .panel-copy { padding: clamp(.8rem, 2.5vw, 1.15rem) clamp(.75rem, 3vw, 1rem); }
     h2 { margin: 0; font-size: clamp(1.35rem, 3.4vw, 2.1rem); }
     .panel p { max-width: 32ch; margin: .6rem auto 0; color: #173346; }
-    .memoir {
-      display: block;
-      margin: 0 auto 2rem;
-      padding: clamp(1rem, 3vw, 1.5rem);
-      background: #f6f0e6;
-      border: 1px solid #e1d5c6;
-      border-radius: 1rem;
-      text-align: center;
-      color: inherit;
-      text-decoration: none;
-    }
-    .memoir h2 { color: #20675e; font-size: clamp(1.35rem, 3vw, 1.75rem); }
-    .memoir p { margin: .4rem auto 0; max-width: 45ch; }
-    .memoir span { display: inline-block; margin-top: .6rem; color: #20675e; font-weight: 700; text-decoration: underline; text-underline-offset: .16em; }
-    .memoir:hover h2 { text-decoration: underline; }
-    .memoir:focus-visible { outline: 3px solid #173346; outline-offset: 4px; }
     .contact-group {
       display: flex;
       align-items: center;
@@ -105,7 +91,10 @@
       <p class="brand">MaiCareNow</p>
       <h1>Helping families prepare before a crisis.</h1>
       <p class="intro">MaiCareNow helps families understand their needs, resources, and costs and put the right support in place. The <a href="about-mai.html#ready-playbook">MaiCareNow Ready Playbook</a> brings it together in a plan your family can use.</p>
-      <a class="about-link" href="about-mai.html">About MaiCareNow</a>
+      <nav class="intro-links" aria-label="About and stories">
+        <a href="about-mai.html">About MaiCareNow</a>
+        <a href="my-mom-our-journey.html">My Mom, Our Journey</a>
+      </nav>
     </header>
 
     <div class="panels">
@@ -146,12 +135,6 @@
         </a>
       </section>
     </div>
-
-    <a class="memoir" href="my-mom-our-journey.html">
-      <h2>My Mom, Our Journey</h2>
-      <p>A personal story about my mom and the life we shared.</p>
-      <span>Read the introduction</span>
-    </a>
 
     <footer>
       <p>Because having a plan and being prepared are two different things.</p>

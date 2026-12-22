@@ -100,6 +100,11 @@
     .select-cta:hover { background: #123b35; text-decoration: underline; }
     .select-cta:focus-visible { outline: 3px solid #173346; outline-offset: 4px; }
     .select-note { margin: .7rem auto 0; font-size: .78rem; color: #365463; padding: 0 .85rem; }
+    .integrity-teaser { margin: 1rem auto 0; padding: clamp(.9rem, 2.6vw, 1.35rem); border-radius: 1rem; background: #e5f2de; color: #07483f; text-align: center; }
+    .integrity-teaser h2 { font-size: clamp(1.3rem, 3vw, 1.65rem); }
+    .integrity-teaser p { margin: .4rem 0; }
+    .integrity-teaser a { display: inline-flex; align-items: center; min-height: 2.75rem; color: #20675e; font-weight: 700; text-underline-offset: .16em; }
+    .integrity-teaser a:focus-visible { outline: 3px solid #173346; outline-offset: 4px; }
   </style>
   <link rel="stylesheet" href="assets/mai-welcome.css">
   <script src="assets/mai-welcome.js" defer></script>
@@ -115,6 +120,12 @@
         <a href="my-mom-our-journey.html">My Mom, Our Journey</a>
       </nav>
     </header>
+
+    <section class="integrity-teaser" aria-labelledby="integrity-teaser-title">
+      <h2 id="integrity-teaser-title">Your Trust Comes First.</h2>
+      <p>People before profit. Integrity without compromise.</p>
+      <a href="about-mai.html#integrity-pledge">Read Our Integrity Pledge</a>
+    </section>
 
     <div class="panels">
       <section class="panel">
@@ -187,6 +198,7 @@
       <a href="https://www.linkedin.com/company/maicarenow/">Follow MaiCareNow on LinkedIn</a>
     </p>
     <nav class="policy-links" aria-label="Policies and contact">
+      <a href="about-mai.html#integrity-pledge">Integrity Pledge</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Use</a>
       <a href="mailto:mai@maicarenow.com">Email Mai</a>

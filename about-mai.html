@@ -26,6 +26,19 @@
       .experience-row > div { padding: .12rem 0; }
       .experience-row > div:first-child { color: #20675e; }
     }
+    .integrity-pledge { margin-block: 2rem; padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid #d4e4df; border-radius: 1rem; background: #f5faf7; scroll-margin-top: 1rem; }
+    .integrity-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+    .integrity-heading img { width: clamp(4rem, 14vw, 5.5rem); height: auto; border-radius: 50%; flex: 0 0 auto; }
+    .integrity-heading > div { flex: 1 1 12rem; min-width: 0; }
+    .integrity-heading h2 { margin: 0 0 .35rem; font-size: clamp(1.4rem, 3.5vw, 1.85rem); color: #07483f; }
+    .integrity-heading p { margin: 0; font-style: italic; }
+    .integrity-values { list-style: none; margin: 1.1rem 0; padding: 1.1rem 0; border-block: 1px solid #d4e4df; display: grid; gap: .9rem; }
+    .integrity-values li { display: grid; grid-template-columns: 2rem minmax(0,1fr); align-items: start; gap: .7rem; margin: 0; }
+    .integrity-values .pledge-check { display: grid; place-items: center; border-radius: .55rem; width: 2rem; height: 2rem; color: #07483f; background: #e5f2de; font-weight: 700; }
+    .integrity-values h3 { margin: 0 0 .15rem; font-size: 1.06rem; color: #07483f; line-height: 1.4; }
+    .integrity-values p { margin: 0; }
+    .integrity-signature { text-align: center; color: #07483f; margin: 0; }
+    .integrity-signature p { margin: .35rem 0 0; }
   </style>
 </head>
 <body>
@@ -38,6 +51,25 @@
       <h2>Why I started MaiCareNow</h2>
       <p>When my mother, my mother-in-law, and my brother-in-law needed care, I saw how quickly families can be asked to make hard decisions. Who should be consulted? Who can make decisions? Who can actually commit to helping week after week?</p>
       <p>I know firsthand the strain caregiving can place on the person who steps in. They may miss work, lose income, or pay care expenses out of their own retirement savings. They can also carry the mental load of keeping everything together. I started MaiCareNow to help families talk about that burden early and share it where they can.</p>
+    </section>
+
+    <section class="integrity-pledge" id="integrity-pledge" aria-labelledby="integrity-title">
+      <div class="integrity-heading">
+        <img src="assets/maicarenow-warm-portrait.webp" alt="Illustrated portrait of Mai, founder of MaiCareNow" width="88" height="88" loading="lazy">
+        <div><h2 id="integrity-title">Our Integrity Pledge</h2><p>Doing what is right, even when no one is watching.</p></div>
+      </div>
+      <ul class="integrity-values">
+        <li><span class="pledge-check" aria-hidden="true">✓</span><div><h3>People Before Profit</h3><p>Your well-being and your family's needs come first.</p></div></li>
+        <li><span class="pledge-check" aria-hidden="true">✓</span><div><h3>Integrity Without Compromise</h3><p>We hold ourselves and our business partners to high ethical standards.</p></div></li>
+        <li><span class="pledge-check" aria-hidden="true">✓</span><div><h3>Honesty and Transparency</h3><p>Clear pricing, honest recommendations and disclosure of financial relationships.</p></div></li>
+        <li><span class="pledge-check" aria-hidden="true">✓</span><div><h3>Independent Guidance</h3><p>Your needs determine our recommendations, not financial incentives.</p></div></li>
+        <li><span class="pledge-check" aria-hidden="true">✓</span><div><h3>Responsible Stewardship</h3><p>We respect your financial resources and the responsible use of Medicare, Medicaid and other healthcare benefits.</p></div></li>
+        <li><span class="pledge-check" aria-hidden="true">✓</span><div><h3>Respect for Your Privacy</h3><p>We protect your personal information and will not sell it.</p></div></li>
+      </ul>
+      <blockquote class="integrity-signature">
+        <p><strong>We exist to serve people, not to exploit the systems designed to support them.</strong></p>
+        <p><em>— Mai, Founder of MaiCareNow</em></p>
+      </blockquote>
     </section>
 
     <section class="experience" aria-labelledby="experience-title">

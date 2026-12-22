@@ -33,6 +33,22 @@
     .button:hover { background: #174d46; }
     footer { text-align: center; margin-top: 1.5rem; }
     @media(max-width: 40rem) { .categories { grid-template-columns: 1fr; } }
+    .independent-living { margin: 0 0 2rem; }
+    .independent-living > h2 { color: #07483f; }
+    .independent-living > p { margin: .5rem 0 1rem; }
+    .independent-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .9rem; }
+    .independent-card { border-radius: 1rem; overflow: hidden; background: #e6f7e7; }
+    .independent-card:nth-child(2) { background: #fceee0; }
+    .independent-card:nth-child(3) { background: #deebfa; }
+    .independent-photo { position: relative; overflow: hidden; aspect-ratio: 1 / 1; background: #f3efe6; }
+    .independent-photo img { display: block; position: absolute; width: 300%; max-width: none; height: auto; top: 50%; left: 0; transform: translateY(-50%); }
+    .independent-card:nth-child(2) img { left: -100%; }
+    .independent-card:nth-child(3) img { left: -200%; }
+    .independent-copy { padding: 1rem; }
+    .independent-copy h3 { font-family: Georgia, serif; color: #07483f; font-size: clamp(1.1rem, 2.2vw, 1.35rem); line-height: 1.2; margin: 0 0 .5rem; }
+    .independent-copy p { margin: 0; }
+    .independent-tagline { color: #07483f; font-size: 1.1rem; margin-top: 1rem !important; }
+    @media(max-width: 40rem) { .independent-grid { grid-template-columns: 1fr; } }
   </style>
   <link rel="stylesheet" href="assets/mai-welcome.css">
   <script src="assets/mai-welcome.js" defer></script>
@@ -47,6 +63,26 @@
       <p class="intro">We believe needing assistance should never mean compromising quality, comfort or dignity. We are researching innovative products and practical ways to make them more affordable for people of all ages.</p>
       <p class="note">Illustrative concepts, not products currently offered for sale or confirmed to be covered by insurance.</p>
     </header>
+    <section class="independent-living" aria-labelledby="independent-title">
+      <h2 id="independent-title">Everyday Independent Living</h2>
+      <p>Thoughtfully designed products that help you stay independent, comfortable and active as life changes.</p>
+      <div class="independent-grid">
+        <article class="independent-card">
+          <div class="independent-photo"><img src="assets/everyday-independent-living.webp" alt="Illustrative concept of a residential split adjustable bed" width="1536" height="1024" loading="lazy"></div>
+          <div class="independent-copy"><h3>Intelligent Beds</h3><p>Adjustable height and positioning for easier movement and restful sleep.</p></div>
+        </article>
+        <article class="independent-card">
+          <div class="independent-photo"><img src="assets/everyday-independent-living.webp" alt="Illustrative concept of a modern smart toilet" width="1536" height="1024" loading="lazy"></div>
+          <div class="independent-copy"><h3>Smart Toilets &amp; Bathrooms</h3><p>Discreet mobility assistance and greater everyday comfort.</p></div>
+        </article>
+        <article class="independent-card">
+          <div class="independent-photo"><img src="assets/everyday-independent-living.webp" alt="Illustrative concept of a leather power lift recliner" width="1536" height="1024" loading="lazy"></div>
+          <div class="independent-copy"><h3>Mobility-Friendly Recliners</h3><p>Stylish seating with gentle standing assistance.</p></div>
+        </article>
+      </div>
+      <p class="independent-tagline">Stay independent. Without making your home look like a hospital.</p>
+      <p class="note">Illustrative concepts; products are under research and are not currently offered for sale.</p>
+    </section>
     <h2>What we are exploring</h2>
     <div class="categories">
       <section class="category"><h3>Home care beds and mattresses</h3><p>Thoughtfully designed adjustable beds, comfort and positioning systems, and solutions that make home care easier.</p></section>

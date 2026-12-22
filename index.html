@@ -81,6 +81,25 @@
     .policy-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 1rem; margin-top: 1rem; }
     .policy-links a { display: inline-flex; align-items: center; min-height: 2.75rem; color: #20675e; text-underline-offset: .16em; }
     .policy-links a:focus-visible { outline: 3px solid #173346; outline-offset: 4px; }
+
+    .select-banner {
+      margin: 0 0 clamp(1.5rem, 4vw, 2.25rem);
+      border-radius: 1.25rem;
+      overflow: hidden;
+      background: #e5f2de;
+      color: #07483f;
+      text-align: center;
+      padding: clamp(1rem, 3vw, 1.75rem) 0;
+    }
+    .select-banner h2 { font-family: system-ui, sans-serif; font-size: clamp(1.7rem, 5vw, 3rem); font-weight: 800; padding-inline: .75rem; }
+    .select-mission { font-weight: 700; font-size: clamp(1rem, 2.8vw, 1.4rem); margin: .5rem auto .9rem; max-width: 55ch; padding-inline: .8rem; }
+    .select-art { position: relative; overflow: hidden; aspect-ratio: 1536 / 585; background: #f6ecd5; }
+    .select-art img { position: absolute; display: block; width: 100%; height: auto; left: 0; top: 0; transform: translateY(-20.5%); }
+    .select-categories { display: grid; grid-template-columns: 1fr 1fr 1.15fr; gap: .35rem; list-style: none; padding: 0 .75rem; margin: .75rem 0 1rem; font-size: clamp(.76rem, 2.1vw, 1.15rem); line-height: 1.3; font-weight: 700; }
+    .select-cta { display: inline-block; max-width: calc(100% - 1.5rem); padding: .7rem 1.5rem; border-radius: 2rem; background: #07483f; color: white; font-weight: 750; font-size: clamp(1rem, 2.4vw, 1.25rem); text-decoration: none; }
+    .select-cta:hover { background: #123b35; text-decoration: underline; }
+    .select-cta:focus-visible { outline: 3px solid #173346; outline-offset: 4px; }
+    .select-note { margin: .7rem auto 0; font-size: .78rem; color: #365463; padding: 0 .85rem; }
   </style>
   <link rel="stylesheet" href="assets/mai-welcome.css">
   <script src="assets/mai-welcome.js" defer></script>
@@ -135,6 +154,22 @@
         </a>
       </section>
     </div>
+
+
+    <section class="select-banner" aria-labelledby="select-title">
+      <h2 id="select-title">MaiCareNow Select</h2>
+      <p class="select-mission">Making better-quality equipment accessible to ordinary families.</p>
+      <div class="select-art">
+        <img src="assets/maicarenow-select.webp" alt="Mai introduces concepts for a smart home care bed, accessible toileting system, lightweight rollator and powered wheelchair." width="1536" height="1024" loading="lazy">
+      </div>
+      <ul class="select-categories">
+        <li>Home care beds</li>
+        <li>Toileting &amp; personal care</li>
+        <li>Mobility &amp; independence</li>
+      </ul>
+      <a class="select-cta" href="maicarenow-select.html">Explore MaiCareNow Select</a>
+      <p class="select-note">Illustrative concepts. Product availability and coverage vary.</p>
+    </section>
 
     <footer>
       <p>Because having a plan and being prepared are two different things.</p>

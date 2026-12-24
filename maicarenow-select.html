@@ -7,52 +7,52 @@
   <meta name="theme-color" content="#fffdf8">
   <title>MaiCareNow Select | Better-quality equipment for ordinary families</title>
   <style>
-    *, *::before, *::after { box-sizing: border-box; }
-    body { margin: 0; background: #fffdf8; color: #173346; font: 1rem/1.6 system-ui, sans-serif; }
-    main { width: min(65rem, calc(100% - clamp(1.5rem, 5vw, 3rem))); margin-inline: auto; padding: clamp(1.5rem, 5vw, 4rem) 0; }
-    a { color: #20675e; font-weight: 700; text-underline-offset: .16em; }
-    a:focus-visible { outline: 3px solid #173346; outline-offset: 4px; }
-    h1, h2 { font-family: Georgia, serif; line-height: 1.15; }
-    h1 { font-size: clamp(2rem, 5vw, 3rem); color: #07483f; margin: .5rem 0; }
-    h2 { font-size: clamp(1.35rem, 3vw, 2rem); margin: 0 0 .6rem; }
-    .hero { text-align: center; background: #e5f2de; border-radius: 1.25rem; overflow: hidden; margin: 1.25rem 0 2rem; padding: 1.2rem 0; }
-    .mission { font-size: clamp(1.05rem, 2.5vw, 1.35rem); font-weight: 700; color: #07483f; padding: 0 1rem; margin: .4rem auto 1rem; }
-    .art { position: relative; overflow: hidden; aspect-ratio: 1536 / 585; }
-    .art img { position: absolute; display: block; width: 100%; height: auto; left: 0; top: 0; transform: translateY(-20.5%); }
-    .intro { max-width: 62ch; margin: 1rem auto 0; padding: 0 1rem; }
-    .note { font-size: .82rem; color: #365463; padding: 0 1rem; margin: .75rem 0 0; }
-    .categories { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .9rem; margin: 1rem 0 2rem; }
-    .category { border-radius: 1rem; background: #e6f7e7; padding: 1.1rem; }
-    .category:nth-child(2n) { background: #fceee0; }
-    .category:nth-child(3n) { background: #deebfa; }
-    .category h3 { margin: 0 0 .35rem; line-height: 1.3; color: #07483f; font-size: 1.15rem; }
-    .category p { margin: 0; }
-    .guidance, .contact { margin: 1.5rem 0; padding: clamp(1rem, 3vw, 1.5rem); background: #f3efe6; border-radius: 1rem; }
-    .contact { text-align: center; background: #e5f2de; }
-    .button { display: inline-block; border-radius: 2rem; padding: .65rem 1.4rem; background: #20675e; color: white; text-decoration: none; }
-    .button:hover { background: #174d46; }
-    footer { text-align: center; margin-top: 1.5rem; }
-    @media(max-width: 40rem) { .categories { grid-template-columns: 1fr; } }
-    .independent-living { margin: 0 0 2rem; }
-    .independent-living > h2 { color: #07483f; }
-    .independent-living > p { margin: .5rem 0 1rem; }
-    .independent-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .9rem; }
-    .independent-card { border-radius: 1rem; overflow: hidden; background: #e6f7e7; }
-    .independent-card:nth-child(2) { background: #fceee0; }
-    .independent-card:nth-child(3) { background: #deebfa; }
-    .independent-photo { position: relative; overflow: hidden; aspect-ratio: 1 / 1; background: #f3efe6; }
-    .independent-photo img { display: block; position: absolute; width: 300%; max-width: none; height: auto; top: 50%; left: 0; transform: translateY(-50%); }
-    .independent-card:nth-child(2) img { left: -100%; }
-    .independent-card:nth-child(3) img { left: -200%; }
-    .independent-copy { padding: 1rem; }
-    .independent-copy h3 { font-family: Georgia, serif; color: #07483f; font-size: clamp(1.1rem, 2.2vw, 1.35rem); line-height: 1.2; margin: 0 0 .5rem; }
-    .independent-copy p { margin: 0; }
-    .independent-tagline { color: #07483f; font-size: 1.1rem; margin-top: 1rem !important; }
-    @media(max-width: 40rem) { .independent-grid { grid-template-columns: 1fr; } }
-    .integrity-promise { margin-top: 1.25rem; padding: clamp(.85rem, 2.5vw, 1.15rem); background: #e5f2de; border-radius: .85rem; color: #173346; }
-    .integrity-promise h3 { color: #07483f; font-family: Georgia, serif; margin: 0 0 .4rem; font-size: 1.25rem; }
-    .integrity-promise p { margin: .5rem 0; }
-    .integrity-promise p:last-child { margin-bottom: 0; }
+
+    *,*::before,*::after { box-sizing:border-box; }
+    :root { --ink:#12313a; --teal:#07514d; --cream:#faf8f3; --sage:#e9ecdf; }
+    body {margin:0;background:var(--cream);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;}
+    main {width:min(65rem,calc(100% - clamp(1.5rem,5vw,3rem)));margin-inline:auto;padding:clamp(1.5rem,4vw,3rem) 0;}
+    a {color:var(--teal);font-weight:700;text-underline-offset:.16em;}
+    a:focus-visible {outline:3px solid var(--teal);outline-offset:4px;}
+    h1,h2,h3 {font-family:Georgia,serif;line-height:1.15;color:var(--ink);}
+    h1 {font-size:clamp(2.6rem,6vw,4rem);letter-spacing:-.025em;margin:0 0 .6rem;}
+    h2 {font-size:clamp(1.6rem,3.5vw,2.25rem);margin:0 0 .65rem;letter-spacing:-.015em;}
+    h3 {font-size:1.3rem;margin:0 0 .5rem;}
+    .hero {max-width:52rem;margin:clamp(1.4rem,4vw,2.5rem) 0 2rem;}
+    .mission {font-size:clamp(1.15rem,2.4vw,1.45rem);font-weight:650;margin:0 0 .7rem;color:var(--teal);}
+    .intro {font-size:1.08rem;margin:0 0 .6rem;max-width:65ch;}
+    .note {font-size:.83rem;color:#435a58;margin:.75rem 0 0;}
+    .independent-living {margin:0 0 2rem;}
+    .independent-living > p {margin:.5rem 0 1rem;}
+    .independent-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;}
+    .independent-card {border-radius:.9rem;overflow:hidden;background:var(--sage);}
+    .independent-card:nth-child(2) {background:#f3e8dd;}
+    .independent-card:nth-child(3) {background:#e5edf0;}
+    .independent-photo {position:relative;overflow:hidden;aspect-ratio:1/1;background:#f3efe6;}
+    .independent-photo img {display:block;position:absolute;width:300%;max-width:none;height:auto;top:50%;left:0;transform:translateY(-50%);}
+    .independent-card:nth-child(2) img {left:-100%;}
+    .independent-card:nth-child(3) img {left:-200%;}
+    .independent-copy {padding:1rem;}
+    .independent-copy p {margin:0;line-height:1.5;}
+    .independent-tagline {color:var(--teal);font-size:1.1rem;font-weight:650;margin-top:1rem!important;}
+    .categories {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:1rem 0 2rem;}
+    .category {border-radius:.75rem;background:#e8ece0;padding:1.1rem;}
+    .category:nth-child(even) {background:#f0e9df;}
+    .category p {margin:0;}
+    .guidance,.contact {margin:1.5rem 0;padding:clamp(1rem,3vw,1.6rem);background:#f2eee5;border-radius:1rem;}
+    .guidance-steps {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;padding:1rem 0;border-bottom:1px solid #c9cfc3;}
+    .guidance-steps p {margin:0;}
+    .guidance-steps strong {display:block;color:var(--teal);margin-bottom:.3rem;}
+    .integrity-promise {margin-top:1.2rem;padding:1rem;background:var(--sage);border-radius:.75rem;}
+    .integrity-promise p {margin:.35rem 0;}
+    .contact {text-align:center;background:var(--sage);}
+    .contact p {max-width:60ch;margin:.65rem auto 1rem;}
+    .button {display:inline-flex;align-items:center;justify-content:center;min-height:2.85rem;border-radius:.7rem;padding:.65rem 1.4rem;background:var(--teal);color:white;text-decoration:none;}
+    .button:hover {background:#173e3c;}
+    footer {display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 1.2rem;margin-top:1.5rem;text-align:center;}
+    footer a {display:inline-flex;align-items:center;min-height:2.75rem;}
+    @media(max-width:42rem){.independent-grid,.categories,.guidance-steps{grid-template-columns:1fr;}.independent-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;}.independent-copy{padding:.85rem;}.independent-copy h3{font-size:1.1rem;}.independent-copy p{font-size:.91rem;}.hero{margin-bottom:1.5rem;}}
+    @media(max-width:24rem){.independent-card{display:block;}.independent-photo{aspect-ratio:1.4/1;}}
   </style>
   <link rel="stylesheet" href="assets/mai-welcome.css">
   <script src="assets/mai-welcome.js" defer></script>
@@ -63,8 +63,7 @@
     <header class="hero">
       <h1>MaiCareNow Select</h1>
       <p class="mission">Making better-quality equipment accessible to ordinary families.</p>
-      <div class="art"><img src="assets/maicarenow-select.webp" alt="Mai introduces concepts for a smart home care bed, accessible toileting system, lightweight rollator and powered wheelchair." width="1536" height="1024"></div>
-      <p class="intro">We believe needing assistance should never mean compromising quality, comfort or dignity. We are researching innovative products and practical ways to make them more affordable for people of all ages.</p>
+      <p class="intro">Needing assistance should never mean compromising quality, comfort or dignity. We research innovative products and practical ways to make them more affordable for people of all ages.</p>
       <p class="note">Illustrative concepts, not products currently offered for sale or confirmed to be covered by insurance.</p>
     </header>
     <section class="independent-living" aria-labelledby="independent-title">
@@ -73,11 +72,11 @@
       <div class="independent-grid">
         <article class="independent-card">
           <div class="independent-photo"><img src="assets/everyday-independent-living.webp" alt="Illustrative concept of a residential split adjustable bed" width="1536" height="1024" loading="lazy"></div>
-          <div class="independent-copy"><h3>Intelligent Beds</h3><p>Adjustable height and positioning for easier movement and restful sleep.</p></div>
+          <div class="independent-copy"><h3>Intelligent Beds</h3><p>Adjustable beds, mattresses and positioning systems for easier movement, comfort and home care.</p></div>
         </article>
         <article class="independent-card">
           <div class="independent-photo"><img src="assets/everyday-independent-living.webp" alt="Illustrative concept of a modern smart toilet" width="1536" height="1024" loading="lazy"></div>
-          <div class="independent-copy"><h3>Smart Toilets &amp; Bathrooms</h3><p>Discreet mobility assistance and greater everyday comfort.</p></div>
+          <div class="independent-copy"><h3>Smart Toilets &amp; Bathrooms</h3><p>Discreet assistance, smart toilets, ergonomic commodes and personal care essentials.</p></div>
         </article>
         <article class="independent-card">
           <div class="independent-photo"><img src="assets/everyday-independent-living.webp" alt="Illustrative concept of a leather power lift recliner" width="1536" height="1024" loading="lazy"></div>
@@ -87,30 +86,30 @@
       <p class="independent-tagline">Stay independent. Without making your home look like a hospital.</p>
       <p>Let MaiCareNow help you find and select innovative solutions that fit your needs, your home and your budget.</p>
     </section>
-    <h2>What we are exploring</h2>
-    <div class="categories">
-      <section class="category"><h3>Home care beds and mattresses</h3><p>Thoughtfully designed adjustable beds, comfort and positioning systems, and solutions that make home care easier.</p></section>
-      <section class="category"><h3>Toileting and personal hygiene</h3><p>Ergonomic commodes, assistive toilet technology and high-quality personal care essentials.</p></section>
-      <section class="category"><h3>Mobility and independence</h3><p>Lightweight rollators, wheelchairs and smarter powered mobility solutions.</p></section>
-      <section class="category"><h3>Bathing and bathroom safety</h3><p>Accessible shower and bathing equipment designed for comfort, stability and dignity.</p></section>
-      <section class="category"><h3>Patient transfer assistance</h3><p>Innovative lifting and transfer equipment designed to support individuals and reduce caregiver strain.</p></section>
-      <section class="category"><h3>Assistive technology</h3><p>Emerging technology that addresses real challenges in everyday living and care.</p></section>
-    </div>
-    <section class="guidance">
-      <h2>Quality, affordability and access</h2>
-      <p><strong>Find it.</strong> We research innovative products worldwide.</p>
-      <p><strong>Select it.</strong> We help you identify solutions that fit your individual needs, your home and your budget.</p>
-      <p><strong>Afford it.</strong> We explore insurance coverage, negotiated discounts, financing and financial assistance opportunities.</p>
-      <h3 style="color:#07483f;margin-bottom:.35rem;">Better living should be within reach.</h3>
-      <p>We are working to make innovative products more accessible through manufacturer partnerships, flexible financing options and financial assistance opportunities.</p>
-      <p>Our approach is to evaluate equipment for safety, reliability, ease of use, comfort, design and total cost. We will explore Medicare and other insurance benefits where applicable, as well as practical alternatives when coverage is limited.</p>
+    <section aria-labelledby="exploring-title">
+      <h2 id="exploring-title">Other equipment we are exploring</h2>
+      <div class="categories">
+        <article class="category"><h3>Mobility and independence</h3><p>Lightweight rollators, wheelchairs and smarter powered mobility solutions.</p></article>
+        <article class="category"><h3>Bathing and bathroom safety</h3><p>Accessible shower and bathing equipment designed for comfort, stability and dignity.</p></article>
+        <article class="category"><h3>Patient transfer assistance</h3><p>Innovative lifting and transfer equipment designed to support individuals and reduce caregiver strain.</p></article>
+        <article class="category"><h3>Assistive technology</h3><p>Emerging technology that addresses everyday living and care challenges.</p></article>
+      </div>
+    </section>
+    <section class="guidance" aria-labelledby="guidance-title">
+      <h2 id="guidance-title">Quality, affordability and access</h2>
+      <div class="guidance-steps">
+        <p><strong>Find it.</strong> We research innovative products worldwide.</p>
+        <p><strong>Select it.</strong> We help identify solutions that fit your needs, your home and your budget.</p>
+        <p><strong>Afford it.</strong> We explore insurance coverage, manufacturer discounts, financing and financial assistance opportunities.</p>
+      </div>
+      <p>We evaluate equipment for safety, reliability, ease of use, comfort, design and total cost. We explore coverage under Medicare and other insurance where applicable, and practical alternatives when coverage is limited.</p>
       <p>Coverage depends on the equipment, eligibility, medical necessity and supplier requirements. MaiCareNow Select is currently a research and development initiative, not a Medicare-enrolled equipment supplier.</p>
       <p><a href="about-mai.html#ready-playbook">Learn about the MaiCareNow Ready Playbook</a></p>
       <section class="integrity-promise" aria-labelledby="integrity-promise-title">
         <h3 id="integrity-promise-title">Our Promise to You</h3>
-        <p>We recommend equipment based on quality, safety, suitability and affordability—not sales commissions or insurance reimbursement potential.</p>
+        <p>Our equipment recommendations are based on quality, safety, suitability and affordability—not sales commissions or insurance reimbursement potential.</p>
         <p>We will never encourage unnecessary purchases simply to generate revenue.</p>
-        <p><a href="about-mai.html#integrity-pledge">Read Our Integrity Pledge</a></p>
+        <p><a href="integrity-pledge.html">Read Our Integrity Pledge</a></p>
       </section>
     </section>
     <section class="contact">
@@ -118,7 +117,7 @@
       <p>Are you or a loved one struggling to find better equipment? Are you a manufacturer with an innovative solution? We would love to hear from you.</p>
       <a class="button" href="mailto:mai@maicarenow.com?subject=MaiCareNow%20Select">Talk with Mai</a>
     </section>
-    <footer><a href="index.html">Back to MaiCareNow home</a> · <a href="about-mai.html#integrity-pledge">Integrity Pledge</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></footer>
+    <footer><a href="index.html">Back to MaiCareNow home</a><a href="integrity-pledge.html">Integrity Pledge</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></footer>
   </main>
   <details class="welcome-widget">
     <summary>

@@ -2,79 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://maicarenow.com/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://maicarenow.com/start-here.html</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://maicarenow.com/how-it-works.html</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://maicarenow.com/lower-prescription-costs.html</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://maicarenow.com/independent-living.html</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://maicarenow.com/care-reports.html</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://maicarenow.com/resources.html</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://maicarenow.com/about-mai.html</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://maicarenow.com/contact.html</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://maicarenow.com/contact-mai.html</loc>
   </url>
   <url>
-    <loc>https://maicarenow.com/faq.html</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://maicarenow.com/start-with-what-you-have.html</loc>
+  </url>
+  <url>
+    <loc>https://maicarenow.com/clarify-who-decides.html</loc>
+  </url>
+  <url>
+    <loc>https://maicarenow.com/plan-in-stages.html</loc>
+  </url>
+  <url>
+    <loc>https://maicarenow.com/review-and-update.html</loc>
+  </url>
+  <url>
+    <loc>https://maicarenow.com/maicarenow-select.html</loc>
+  </url>
+  <url>
+    <loc>https://maicarenow.com/integrity-pledge.html</loc>
+  </url>
+  <url>
+    <loc>https://maicarenow.com/work-with-maicarenow.html</loc>
   </url>
   <url>
     <loc>https://maicarenow.com/privacy.html</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://maicarenow.com/terms.html</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://maicarenow.com/my-mom-our-journey.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://maicarenow.com/my-mom-our-journey-chapter-1.html</loc>
+  </url>
+  <url>
+    <loc>https://maicarenow.com/my-mom-our-journey-chapter-2.html</loc>
   </url>
 </urlset>

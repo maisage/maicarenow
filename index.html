@@ -15,7 +15,8 @@ main{width:min(72rem,calc(100% - clamp(2rem,6vw,4.5rem)));margin-inline:auto;pad
 h1,h2,h3,.brand,.footer-message{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.1}
 a{color:var(--teal);text-underline-offset:.15em}
 a:focus-visible{outline:3px solid var(--teal);outline-offset:4px}
-.brand{text-align:center;font-size:clamp(1.8rem,3.5vw,2.55rem);font-weight:700;margin:.1rem 0 2.2rem}
+.brand{display:flex;align-items:center;justify-content:center;gap:.65rem;text-align:center;font-size:clamp(1.8rem,3.5vw,2.55rem);font-weight:700;margin:.1rem 0 2.2rem}
+.brand-logo{display:block;width:clamp(3rem,6vw,4rem);height:auto;border-radius:.4rem;flex:none}
 .hero{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(1rem,4vw,3.5rem);align-items:center;padding:clamp(.6rem,2vw,1.3rem) .5rem 1.3rem}
 .hero h1{margin:0 0 .85rem;font-size:clamp(2.35rem,5.15vw,4.3rem);letter-spacing:-.035em;text-wrap:balance}
 .hero .intro{margin:0 0 1.4rem;max-width:48ch;font-size:clamp(1.05rem,2.1vw,1.4rem);line-height:1.4}
@@ -117,6 +118,7 @@ footer{text-align:center}
       "@id": "https://maicarenow.com/#organization",
       "name": "MaiCareNow",
       "url": "https://maicarenow.com/",
+      "logo": "https://maicarenow.com/assets/maicarenow-support-logo.webp",
       "description": "Independent, nonmedical family care planning and caregiver support, with integrity and transparency.",
       "email": "mai@maicarenow.com",
       "sameAs": [
@@ -150,7 +152,7 @@ footer{text-align:center}
 <body>
   <main>
     <header>
-      <p class="brand">MaiCareNow</p>
+      <p class="brand"><img src="assets/maicarenow-support-logo.webp" width="64" height="64" alt="" class="brand-logo"><span>MaiCareNow</span></p>
       <div class="hero">
         <div class="hero-copy">
           <h1>Helping families prepare before a crisis.</h1>

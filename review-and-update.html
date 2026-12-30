@@ -9,10 +9,26 @@
   <style>
     .review-page { --page-width: 64rem; }
     .review-copy { max-width: 44rem; margin-inline: auto; }
-    .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
-    .review-roadmap { margin: clamp(1.5rem, 4vw, 2.5rem) 0; }
-    .review-roadmap img { display: block; width: 100%; height: auto; border: 1px solid #d9d1c2; border-radius: .9rem; }
-    .review-roadmap figcaption { margin-top: .55rem; font-size: .95rem; }
+    .review-copy h1 { margin-block: 1.35rem .7rem; color: #173346; }
+    .review-copy .intro { margin: 0; color: #435a58; }
+    .review-roadmap { max-width: 44rem; margin: 1.4rem auto 1.6rem; }
+    .review-cycle { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "monitor review" "follow update"; gap: 2rem 2.3rem; position: relative; margin: 0; padding: 0; list-style: none; }
+    .review-cycle li { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; min-height: 4rem; margin: 0; padding: .6rem .4rem; border: 1px solid #a3bfb1; border-radius: .65rem; background: #e6f2ee; color: #214d49; line-height: 1.35; }
+    .review-cycle strong { font-size: clamp(.9rem, 2.3vw, 1.05rem); }
+    .review-cycle span { font-size: clamp(.82rem, 2vw, .95rem); }
+    .review-cycle li:nth-child(1) { grid-area: monitor; }
+    .review-cycle li:nth-child(2) { grid-area: review; }
+    .review-cycle li:nth-child(3) { grid-area: update; }
+    .review-cycle li:nth-child(4) { grid-area: follow; }
+    .review-cycle li::after { position: absolute; font-size: 1.45rem; line-height: 1; font-weight: 700; color: #548574; }
+    .review-cycle li:nth-child(1)::after { content: "→"; right: -1.85rem; top: 50%; transform: translateY(-50%); }
+    .review-cycle li:nth-child(2)::after { content: "↓"; left: 50%; bottom: -1.8rem; transform: translateX(-50%); }
+    .review-cycle li:nth-child(3)::after { content: "←"; left: -1.85rem; top: 50%; transform: translateY(-50%); }
+    .review-cycle li:nth-child(4)::after { content: "↑"; left: 50%; top: -1.8rem; transform: translateX(-50%); }
+    .review-cycle-label { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: #435a58; font-size: clamp(.65rem, 1.9vw, .85rem); font-weight: 650; white-space: nowrap; pointer-events: none; }
+    .review-cycle-wrap { position: relative; }
+    .review-roadmap figcaption { margin-top: .9rem; padding: .6rem .8rem; border-radius: .55rem; background: #f1eadc; text-align: center; color: #435a58; font-size: .95rem; }
+    @media (max-width: 24rem) { .review-cycle { gap: 2rem 1.7rem; } .review-cycle li:nth-child(1)::after { right: -1.45rem; } .review-cycle li:nth-child(3)::after { left: -1.45rem; } .review-cycle-label { font-size: .63rem; } }
     .follow-up-services { margin-block: 2rem; }
     .check-in-notice { margin-block: 1.25rem; padding: .9rem 1rem; border: 1px solid #ded5c5; border-radius: .75rem; background: #fffaf0; }
     .check-in-notice p { margin: 0; }
@@ -60,13 +76,21 @@
   <main class="review-page">
     <header class="review-copy">
       <a href="index.html" class="mcn-brand-nav"><img class="mcn-brand-nav-logo" src="assets/maicarenow-support-logo.webp" alt="" width="48" height="48"><span>Back to MaiCareNow home</span></a>
-      <h1 class="visually-hidden">Monitor, review, and update</h1>
+      <h1>Monitor, review, and update</h1>
+      <p class="intro">Keep your family care plan current as circumstances change.</p>
     </header>
 
     <figure class="review-roadmap">
-      <img src="assets/maicarenow-review-roadmap.webp" width="1536" height="1024"
-        alt="Illustrated loop for reviewing a family care plan, with a shortcut to review sooner when circumstances change.">
-      <figcaption class="review-copy"><a href="assets/maicarenow-review-roadmap.webp">Open the full-size roadmap</a></figcaption>
+      <div class="review-cycle-wrap">
+        <ol class="review-cycle" aria-label="Continuous care-plan improvement cycle">
+          <li><strong>1. Monitor</strong><span>Check in</span></li>
+          <li><strong>2. Review</strong><span>Identify changes</span></li>
+          <li><strong>3. Update</strong><span>Assign actions</span></li>
+          <li><strong>4. Follow up</strong><span>Verify completion</span></li>
+        </ol>
+        <span class="review-cycle-label" aria-hidden="true">Continuous improvement</span>
+      </div>
+      <figcaption>Review sooner whenever health, available support or costs change.</figcaption>
     </figure>
 
     <section class="care-log" aria-labelledby="care-log-title">

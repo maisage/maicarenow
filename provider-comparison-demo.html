@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore a fictional example of how MaiCareNow compares care providers based on quality, affordability, evidence and family needs.">
+  <meta name="description" content="Compare real assisted living options in Houston and Austin using dated, linked provider information and Texas HHSC public records.">
   <meta name="theme-color" content="#fffdf8">
   <title>Compare Your Care Options | MaiCareNow</title>
   <link rel="canonical" href="https://maicarenow.com/provider-comparison-demo.html">
@@ -43,6 +43,13 @@
     .section-note {color:#435a54;max-width:50rem;}
     @media(max-width:50rem){.cards{grid-template-columns:1fr;}.evidence{grid-template-columns:1fr;}.provider{padding:1rem;}}
     @media(min-width:50.01rem) and (max-width:65rem){.cards{gap:.65rem;}.provider{padding:.9rem;}}
+    .city-nav {display:flex;flex-wrap:wrap;gap:.65rem;margin-block:1.25rem;}
+    .city-nav a {display:inline-block;border:1px solid #20675e;border-radius:.55rem;padding:.55rem .9rem;text-decoration:none;}
+    .city {scroll-margin-top:1rem;margin-block:2rem;}
+    .license {padding:.5rem .65rem;background:#e6f2ee;border-radius:.45rem;font-size:.88rem;color:#214d49;margin:.55rem 0 .8rem;}
+    .provider .cost {font-size:1.25rem;}
+    .fine {font-size:.88rem;color:#435a54;}
+    .provider details {margin-top:auto;}
   </style>
 </head>
 <body>
@@ -50,50 +57,105 @@
   <a href="start-with-what-you-have.html" class="mcn-brand-nav"><img class="mcn-brand-nav-logo" src="assets/maicarenow-support-logo.webp" alt="" width="48" height="48"><span>Back to Start with What You Have</span></a>
   <header class="comparison-intro">
     <h1>Compare your care options</h1>
-    <p class="intro">Look beyond the brochure. See how care options can be compared against your loved one's needs, your budget, and the evidence available.</p>
+    <p class="intro">Explore real assisted-living options in Houston and Austin. Compare published costs, support services and regulatory records before deciding what fits your family.</p>
   </header>
-  <aside class="demo-note" aria-label="Demonstration notice"><p><strong>Fictional demonstration.</strong> The providers, prices, findings and scores below are invented examples, not actual facilities, verified ratings, quotes or recommendations. No personal information is collected.</p></aside>
+  <aside class="demo-note" aria-label="Data freshness and scope"><p><strong>Information reviewed December 30, 2026 · Weekly review planned.</strong> This is a static research snapshot, not a live feed. Sources may change between weekly reviews. Original source dates may be older; confirm pricing, availability and current regulatory status directly before making decisions. These are selected examples, not a comprehensive directory or recommendations.</p></aside>
+  <nav class="city-nav" aria-label="Choose a comparison"><a href="#houston">Houston — 3 providers</a><a href="#austin">Austin — 3 providers</a></nav>
   <section class="scenario" aria-labelledby="scenario-heading">
-    <h2 id="scenario-heading">Example family situation</h2>
-    <p>A family is exploring assisted living for a loved one who needs help with daily routines, values independence and wants to remain near family. Their illustrative monthly budget is $5,000.</p>
+    <h2 id="scenario-heading">How to read the comparisons</h2>
+    <p>All six providers are listed in Texas HHSC’s assisted-living records as licensed Type B facilities. The listings indicate no Medicare or Medicaid acceptance for these assisted-living records; verify payment options directly. A license is not a quality rating. Provider service descriptions are self-reported, not independently audited. Prices are starting amounts, not guaranteed all-in quotes.</p>
   </section>
-  <section aria-labelledby="compare-heading">
-    <h2 id="compare-heading">Compare three options</h2>
-    <p class="section-note">Example scores are illustrative snapshots, not calculated ratings. Open each evidence note to see what the family would need to confirm before choosing.</p>
+  <section class="city" id="houston" aria-labelledby="houston-heading">
+    <h2 id="houston-heading">Houston assisted living</h2>
+    <p class="section-note">Three real options, compared on the same criteria. Order is not a ranking.</p>
     <div class="cards">
       <article class="provider">
-        <h3>Example Provider A</h3><p class="kind">Assisted living · fictional</p>
-        <p class="score"><strong>78</strong><small>/ 100 sample score</small></p><div class="meter" aria-hidden="true"><span style="width:78%"></span></div>
-        <dl><dt>Illustrative monthly cost</dt><dd class="cost">$4,600</dd><dt>Quality &amp; oversight</dt><dd>Sample records suggest routine safety reviews; current documentation would need confirmation.</dd><dt>Daily support</dt><dd>Help with daily routines and medication reminders in this scenario.</dd><dt>Family fit</dt><dd>Within the example budget, but farther from family.</dd><dt>Key question</dt><dd>What additional charges apply as support needs change?</dd></dl>
-        <details><summary>Evidence to request</summary><ul><li>Current licensing and inspection records.</li><li>Written fee schedule and add-on charges.</li><li>Staffing coverage and travel time for family visits.</li></ul></details>
+        <h3>Brookdale Memorial Oaks</h3><p class="kind">1414 Sandy Springs Road, Houston, TX 77042</p>
+        <p class="license"><strong>Texas HHSC: listed as licensed · Type B</strong></p>
+        <dl><dt>Published starting price</dt><dd class="cost">$3,865/mo base rent</dd><dd class="fine">Provider listing dated Dec. 22, 2026; personal care and other fees are additional.</dd>
+        <dt>State-listed capacity</dt><dd>120 beds · Alzheimer’s certification: Yes</dd>
+        <dt>Services described by provider</dt><dd>Assisted living and memory care; provider advertises help with bathing, dressing and medication management, dining, transportation and staff available for emergencies around the clock.</dd>
+        <dt>Inspection record</dt><dd>Portal displays Sep. 22, 2014; no state violations cited for that recorded inspection. The date is old, so current inspection findings remain unverified.</dd>
+        <dt>Enforcement record</dt><dd>No enforcement actions displayed by the portal.</dd>
+        <dt>What to verify next</dt><dd>Request the all-in monthly quote for the required care level, current inspection report and staffing schedule.</dd></dl>
+        <details><summary>Source records</summary><ul><li><a href="https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-detail?c__accountidparam=001cv00000Rs6b3AAB">Texas HHSC facility record</a> — General, Inspections and Enforcement Actions tabs.</li><li><a href="https://www.brookdale.com/en/communities/brookdale-memorial-oaks.html?rr=4">Provider information</a></li></ul></details>
       </article>
       <article class="provider">
-        <h3>Example Provider B</h3><p class="kind">Assisted living · fictional</p>
-        <p class="score"><strong>86</strong><small>/ 100 sample score</small></p><div class="meter" aria-hidden="true"><span style="width:86%"></span></div>
-        <dl><dt>Illustrative monthly cost</dt><dd class="cost">$5,200</dd><dt>Quality &amp; oversight</dt><dd>Sample records suggest regular training and incident reviews; current documentation would need confirmation.</dd><dt>Daily support</dt><dd>Structured activities and a broader range of daily support in this scenario.</dd><dt>Family fit</dt><dd>Closer to family, but exceeds the example budget.</dd><dt>Key question</dt><dd>Is the extra cost sustainable if care needs increase?</dd></dl>
-        <details><summary>Evidence to request</summary><ul><li>Current licensing, inspections and complaint records.</li><li>Written pricing for the requested level of care.</li><li>Staff coverage, activity schedule and escalation process.</li></ul></details>
+        <h3>Belmont Village Hunters Creek</h3><p class="kind">7667 Woodway Drive, Houston, TX 77063</p>
+        <p class="license"><strong>Texas HHSC: listed as licensed · Type B</strong></p>
+        <dl><dt>Published starting price</dt><dd class="cost">Request a quote</dd><dd class="fine">No assisted-living price verified on the provider page reviewed.</dd>
+        <dt>State-listed capacity</dt><dd>191 beds · Alzheimer’s certification: Yes</dd>
+        <dt>Services described by provider</dt><dd>Assisted living, early memory care and cognitive programs; provider reports licensed nurses onsite 24/7, medication management and access to physical, speech and occupational therapy.</dd>
+        <dt>Inspection record</dt><dd>Portal displays Nov. 13, 2014; no state violations cited for that recorded inspection. The date is old, so current inspection findings remain unverified.</dd>
+        <dt>Enforcement record</dt><dd>No enforcement actions displayed by the portal.</dd>
+        <dt>What to verify next</dt><dd>Ask for a written base rent and care-fee breakdown, staffing levels and updated inspection history.</dd></dl>
+        <details><summary>Source records</summary><ul><li><a href="https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-detail?c__accountidparam=001cv00000RqjUBAAZ">Texas HHSC facility record</a> — General, Inspections and Enforcement Actions tabs.</li><li><a href="https://www.belmontvillage.com/locations/hunters-creek-houston-tx/">Provider information</a></li></ul></details>
       </article>
       <article class="provider">
-        <h3>Example Provider C</h3><p class="kind">Assisted living · fictional</p>
-        <p class="score"><strong>72</strong><small>/ 100 sample score</small></p><div class="meter" aria-hidden="true"><span style="width:72%"></span></div>
-        <dl><dt>Illustrative monthly cost</dt><dd class="cost">$3,900</dd><dt>Quality &amp; oversight</dt><dd>Sample documentation is incomplete; important quality questions remain open.</dd><dt>Daily support</dt><dd>Basic daily assistance in this scenario, with fewer optional services.</dd><dt>Family fit</dt><dd>Leaves more budget flexibility, but some desired services are unclear.</dd><dt>Key question</dt><dd>Can the provider meet the current and anticipated needs?</dd></dl>
-        <details><summary>Evidence to request</summary><ul><li>Missing inspection and licensing documentation.</li><li>Written scope of included services.</li><li>Support limitations, staffing and transfer policies.</li></ul></details>
+        <h3>Parkway by Buckner (Parkway Place)</h3><p class="kind">1321 Park Bayou Drive, Houston, TX 77077</p>
+        <p class="license"><strong>Texas HHSC: listed as licensed · Type B</strong></p>
+        <dl><dt>Published starting price</dt><dd class="cost">$7,455 starting price</dd><dd class="fine">Provider FAQ; billing period, inclusions, additional care charges and any entrance fee for assisted living must be confirmed.</dd>
+        <dt>State-listed capacity</dt><dd>92 beds · Alzheimer’s certification: Yes</dd>
+        <dt>Services described by provider</dt><dd>Nonprofit campus advertising independent living, assisted living, memory support, rehabilitation and long-term care; dining, wellness facilities and transportation.</dd>
+        <dt>Inspection record</dt><dd>Portal displays Dec. 30, 2015; no state violations cited for that recorded inspection. The date is old, so current inspection findings remain unverified.</dd>
+        <dt>Enforcement record</dt><dd>No enforcement actions displayed by the portal.</dd>
+        <dt>What to verify next</dt><dd>Confirm direct-entry assisted living terms, whether the starting price includes needed care and future transfer arrangements.</dd></dl>
+        <details><summary>Source records</summary><ul><li><a href="https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-detail?c__accountidparam=001cv00000RsY0NAAV">Texas HHSC facility record</a> — General, Inspections and Enforcement Actions tabs.</li><li><a href="https://parkwaybybuckner.org/about/faqs/">Provider information</a></li></ul></details>
+      </article>
+    </div>
+  </section>
+  <section class="city" id="austin" aria-labelledby="austin-heading">
+    <h2 id="austin-heading">Austin assisted living</h2>
+    <p class="section-note">Three real options, compared on the same criteria. Order is not a ranking.</p>
+    <div class="cards">
+      <article class="provider">
+        <h3>Brookdale Beckett Meadows</h3><p class="kind">7709 Beckett Road, Austin, TX 78749</p>
+        <p class="license"><strong>Texas HHSC: listed as licensed · Type B</strong></p>
+        <dl><dt>Published starting price</dt><dd class="cost">$5,095/mo base rent</dd><dd class="fine">Provider listing dated Dec. 19, 2026; personalized care and additional fees are extra.</dd>
+        <dt>State-listed capacity</dt><dd>95 beds · Alzheimer’s certification: Yes</dd>
+        <dt>Services described by provider</dt><dd>Assisted living and memory care; provider advertises individualized support, dining, emergency staff availability, outdoor areas and activities.</dd>
+        <dt>Inspection record</dt><dd>Portal displays Mar. 4, 2015; no state violations cited for that recorded inspection. The date is old, so current inspection findings remain unverified.</dd>
+        <dt>Enforcement record</dt><dd>No enforcement actions displayed by the portal.</dd>
+        <dt>What to verify next</dt><dd>Request a current all-in quote, latest inspection history and a care plan for the resident’s needs.</dd></dl>
+        <details><summary>Source records</summary><ul><li><a href="https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-detail?c__accountidparam=001cv00000RpKs1AAF">Texas HHSC facility record</a> — General, Inspections and Enforcement Actions tabs.</li><li><a href="https://www.brookdale.com/en/communities/brookdale-beckett-meadows.html">Provider information</a></li></ul></details>
+      </article>
+      <article class="provider">
+        <h3>Asher Point Senior Living of Austin</h3><p class="kind">11279 Taylor Draper Lane, Austin, TX 78759</p>
+        <p class="license"><strong>Texas HHSC: listed as licensed · Type B</strong></p>
+        <dl><dt>Published starting price</dt><dd class="cost">Request a quote</dd><dd class="fine">Provider floor-plan page reviewed does not display a dollar price; care charges are separate from advertised starting-price structure.</dd>
+        <dt>State-listed capacity</dt><dd>44 beds · Alzheimer’s certification: No</dd>
+        <dt>Services described by provider</dt><dd>Independent and assisted living; provider advertises tailored support, medication management, meals, housekeeping and transportation. State listing does not show Alzheimer's certification.</dd>
+        <dt>Inspection record</dt><dd>Portal does not display a usable comprehensive inspection date; current findings are unverified.</dd>
+        <dt>Enforcement record</dt><dd>No enforcement actions displayed by the portal.</dd>
+        <dt>What to verify next</dt><dd>Ask about care charges, current inspection report, support limits and transition options if memory-care needs develop.</dd></dl>
+        <details><summary>Source records</summary><ul><li><a href="https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-detail?c__accountidparam=001cv00000RqHgtAAF">Texas HHSC facility record</a> — General, Inspections and Enforcement Actions tabs.</li><li><a href="https://www.asherpointaustin.com/living-options/assisted-living/">Provider information</a> · <a href="https://www.asherpointaustin.com/floor-plans/">Floor plans and pricing information</a></li></ul></details>
+      </article>
+      <article class="provider">
+        <h3>The Watermark at Southpark Meadows</h3><p class="kind">9320 Alice Mae Lane, Austin, TX 78748</p>
+        <p class="license"><strong>Texas HHSC: listed as licensed · Type B</strong></p>
+        <dl><dt>Published starting price</dt><dd class="cost">$5,250/mo studio rent + care</dd><dd class="fine">Published assisted-living care fee starts at $450/mo; illustrative combined minimum $5,700/mo, before one-time or other charges. Confirm availability.</dd>
+        <dt>State-listed capacity</dt><dd>122 beds · Alzheimer’s certification: Yes</dd>
+        <dt>Services described by provider</dt><dd>Assisted living and memory care; provider advertises dining, housekeeping, scheduled transportation, activities and individualized care.</dd>
+        <dt>Inspection record</dt><dd>Portal does not display a usable comprehensive inspection date; current findings are unverified.</dd>
+        <dt>Enforcement record</dt><dd>Portal lists an administrative penalty dated Sep. 8, 2025, final assessed amount $3,000. Cause and corrective-action status not established by this record.</dd>
+        <dt>What to verify next</dt><dd>Request the current inspection report, details and correction status for the listed action, and a written care-inclusive quote.</dd></dl>
+        <details><summary>Source records</summary><ul><li><a href="https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-detail?c__accountidparam=001cv00000RpQtBAAV">Texas HHSC facility record</a> — General, Inspections and Enforcement Actions tabs.</li><li><a href="https://www.watermarkcommunities.com/our-communities/texas/austin/the-watermark-at-southpark-meadows/pricing/">Provider information and pricing</a></li></ul></details>
       </article>
     </div>
   </section>
   <section class="outcome" aria-labelledby="takeaway">
-    <h2 id="takeaway">A higher score is not automatically the right choice</h2>
-    <p>In this example, Provider B has the highest sample score but costs more than the family's budget. Provider C costs less, but important information is missing. A family should weigh the trade-offs, ask questions, visit the providers and verify the details before deciding.</p>
+    <h2 id="takeaway">A lower starting price does not automatically mean better value</h2>
+    <p>Care charges, one-time fees, available services, location and changing needs all affect the overall decision. The Texas portal shows old or missing inspection dates for these records. No displayed enforcement action is not proof of a clean history. We have not assigned numeric quality scores or rankings because current inspection evidence and individual family needs are not fully established.</p>
   </section>
   <section aria-labelledby="evidence-heading">
     <h2 id="evidence-heading">What MaiCareNow looks for</h2>
     <div class="evidence">
-      <div><strong>Quality and oversight</strong> Current licensing, inspection findings, documented complaints and corrective actions.</div>
+      <div><strong>Quality and oversight</strong> Current licensing, inspection findings, documented enforcement and corrective actions.</div>
       <div><strong>Affordability</strong> Base price, care-related charges, extra fees and likely changes over time.</div>
-      <div><strong>Services and suitability</strong> Support capabilities, daily routines, location, accessibility and family priorities.</div>
-      <div><strong>Evidence and gaps</strong> Current source information, provider answers and items that still need verification.</div>
+      <div><strong>Services and suitability</strong> Support capabilities, daily routines, accessibility, location and family priorities.</div>
+      <div><strong>Evidence and gaps</strong> Source dates, provider answers and matters that still need verification.</div>
     </div>
-    <p class="section-note">MaiCareNow helps families evaluate information; it does not guarantee provider quality or make the family's care decision. Actual comparisons are based on each family's situation and current source information.</p>
+    <p class="section-note">MaiCareNow helps families evaluate information; it does not guarantee provider quality or make the family's care decision. Actual comparisons are tailored to each family's situation. See the <a href="https://tulip.hhs.texas.gov/TULIP/s/ltc-provider-search">Texas HHSC Long-Term Care Provider Search</a> and <a href="https://www.hhs.texas.gov/providers/long-term-care-providers/assisted-living-facilities-alf">Texas assisted-living resources</a> for official records and guidance.</p>
   </section>
   <section class="outcome" aria-labelledby="help-heading">
     <h2 id="help-heading">Need help comparing actual care options?</h2>

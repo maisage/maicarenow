@@ -7,12 +7,17 @@
   <title>Family Care Decisions &amp; Responsibilities | MaiCareNow</title>
   <link rel="stylesheet" href="care-planning.css?v=responsive-1">
   <style>
-    .decisions-page { --page-width: 64rem; }
+    .decisions-page { --page-width: 44rem; }
     .decisions-copy { max-width: 44rem; margin-inline: auto; }
-    .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
-    .family-table { margin: clamp(1.5rem, 4vw, 2.5rem) 0; }
-    .family-table img { display: block; width: 100%; height: auto; border: 1px solid #d9d1c2; border-radius: .9rem; }
-    .family-table figcaption { margin-top: .55rem; font-size: .95rem; }
+    .decisions-copy h1 { color: #173346; margin-block: 1.35rem .7rem; }
+    .decisions-copy .intro { margin: 0 0 1.35rem; color: #435a58; }
+    .decision-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; margin: 1.4rem 0 1.5rem; padding: 0; list-style: none; }
+    .decision-card { display: flex; flex-direction: column; align-items: flex-start; gap: .45rem; padding: clamp(.9rem, 2.7vw, 1.25rem); border: 1px solid #cbdad2; border-radius: .8rem; background: #fff; }
+    .decision-grid li { margin-top: 0; }
+    .decision-card h2 { font-size: 1.25rem; color: #173346; margin: 0; }
+    .decision-card p { margin: 0; color: #435a58; line-height: 1.55; }
+    .decision-icon { display: block; width: 1.65rem; height: 1.65rem; color: #20675e; }
+    @media (max-width: 33rem) { .decision-grid { grid-template-columns: 1fr; gap: .7rem; } }
   </style>
   <link rel="stylesheet" href="assets/mai-welcome.css">
   <script src="assets/mai-welcome.js" defer></script>
@@ -26,25 +31,29 @@
   <main class="decisions-page">
     <div class="decisions-copy">
       <a href="index.html" class="mcn-brand-nav"><img class="mcn-brand-nav-logo" src="assets/maicarenow-support-logo.webp" alt="" width="48" height="48"><span>Back to MaiCareNow home</span></a>
-      <h1 class="visually-hidden">Clarify who decides</h1>
-    </div>
-
-    <figure class="family-table">
-      <a href="assets/maicarenow-family-decision-table.webp">
-        <img src="assets/maicarenow-family-decision-table.webp" width="1536" height="1024"
-          alt="Who’s at the table? A loved one leads a family conversation about who decides, who should be consulted, who can help, and who can step in.">
-      </a>
-      <figcaption class="decisions-copy"><a href="assets/maicarenow-family-decision-table.webp">Open the full-size illustration</a></figcaption>
-    </figure>
-
-    <div class="decisions-copy">
-      <h2>Where to begin</h2>
-      <p>Protect your loved one’s voice. Ask how they feel, what matters to them and what they want. Keep their wishes at the center of the discussion, even when someone else needs to act on their behalf.</p>
-      <ul>
-        <li><strong>Who decides?</strong> Start by asking how your loved one wants to make decisions. If someone may need to act on their behalf, write down what authority or paperwork needs to be verified.</li>
-        <li><strong>Who should be consulted?</strong> Ask your loved one whom they want involved and what they’re comfortable sharing.</li>
-        <li><strong>Who can help?</strong> Ask each person what they can realistically commit to, such as rides, appointments, paperwork, or regular check-ins.</li>
-        <li><strong>Who’s the backup?</strong> Name someone to call if the first helper is unavailable. Confirm the backup is willing and knows what to do.</li>
+      <h1>Clarify who decides</h1>
+      <p class="intro">Protect your loved one’s voice. Ask how they feel, what matters to them and what they want. Keep their wishes at the center of the discussion, even when someone else needs to act on their behalf.</p>
+      <ul class="decision-grid" aria-label="Four key family decision and support roles">
+        <li class="decision-card">
+          <svg class="decision-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 10.5-4M15 17l2 2 4-4"/></svg>
+          <h2>Who decides?</h2>
+          <p>Start by asking how your loved one wants to make decisions. If someone may need to act on their behalf, write down what authority or paperwork needs to be verified.</p>
+        </li>
+        <li class="decision-card">
+          <svg class="decision-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg>
+          <h2>Who should be consulted?</h2>
+          <p>Ask your loved one whom they want involved and what they’re comfortable sharing.</p>
+        </li>
+        <li class="decision-card">
+          <svg class="decision-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 14l5-5 4 3 4-3 5 5M3 14l6 6 3-3 3 3 6-6M8 9l3-3 3 1 2 2"/></svg>
+          <h2>Who can help?</h2>
+          <p>Ask each person what they can realistically commit to, such as rides, appointments, paperwork, or regular check-ins.</p>
+        </li>
+        <li class="decision-card">
+          <svg class="decision-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2 20v-2a6 6 0 0 1 12 0v2M15 15a4 4 0 0 1 7 3v2"/></svg>
+          <h2>Who’s the backup?</h2>
+          <p>Name someone to call if the first helper is unavailable. Confirm the backup is willing and knows what to do.</p>
+        </li>
       </ul>
       <section class="outcome">
       <h2>What you’ll have</h2>

@@ -25,9 +25,6 @@
     .request-button:disabled {background:#687c76;cursor:default;}
     .request-button:focus-visible {outline:3px solid #173346;outline-offset:3px;}
     .details-note {font-size:.93rem;color:#435a54;}
-    .draft-text {display:block;width:100%;min-height:10rem;padding:.7rem;border:1px solid #cadbd3;border-radius:.4rem;font:inherit;color:#173346;background:#fff;resize:vertical;}
-    .manual-draft {margin-top:1rem;}
-    .manual-draft summary {color:#20675e;font-weight:700;cursor:pointer;}
   </style>
 </head>
 <body>
@@ -54,17 +51,10 @@
           <label class="pick"><input type="checkbox" name="service" value="On-Site Facility Verification — starting at $150 per facility" data-key="onsite"><span><strong>On-Site Facility Verification</strong><small>Starting at $150 per facility · Arranged visit to review available documents and request permitted copies. Houston and Austin pilot; travel and scope confirmed first.</small></span></label>
           <label class="pick"><input type="checkbox" name="service" value="Equipment Research &amp; Sourcing — quote requested" data-key="equipment"><span><strong>Equipment Research &amp; Sourcing</strong><small>Quote before work begins · Find and compare equipment, suppliers, costs, purchase or rental options and potential coverage or assistance. Not a prescription or equipment sale.</small></span></label>
         </fieldset>
+        <label class="pick"><input type="checkbox" name="service" value="Other" data-key="other"><span><strong>Other</strong><small>Tell us what you need in your email.</small></span></label>
         <p class="details-note">This is a request, not a booking or charge. We confirm the scope, availability and fees before work begins. Please do not include medical records, payment details or sensitive personal information in your first email.</p>
         <button class="request-button" id="open-request" type="submit" disabled>Open email to MaiCareNow</button>
         <p id="selection-status" class="details-note" aria-live="polite">Select at least one service.</p>
-        <details class="manual-draft">
-          <summary>Email app not opening?</summary>
-          <p>Copy the prepared message below into your email app and send it to <a href="mailto:mai@maicarenow.com">mai@maicarenow.com</a>.</p>
-          <label for="draft-subject">Subject</label>
-          <input id="draft-subject" class="draft-text" style="min-height:0;resize:none" readonly value="MaiCareNow Service Request">
-          <label for="draft-body">Message</label>
-          <textarea id="draft-body" class="draft-text" readonly>Select your services to prepare a message.</textarea>
-        </details>
         <noscript><p>Email <a href="mailto:mai@maicarenow.com?subject=MaiCareNow%20Service%20Request">mai@maicarenow.com</a> and list the services you need.</p></noscript>
       </form>
     </section>
@@ -94,16 +84,12 @@
     const choices = Array.from(form.querySelectorAll('input[name="service"]'));
     const button = document.getElementById('open-request');
     const status = document.getElementById('selection-status');
-    const subjectField = document.getElementById('draft-subject');
-    const bodyField = document.getElementById('draft-body');
     const defaults = new URLSearchParams(location.search).getAll('service');
     choices.forEach(choice => { if (defaults.includes(choice.dataset.key)) choice.checked = true; });
     function prepare() {
       const selected = choices.filter(choice => choice.checked);
       const subject = 'MaiCareNow Service Request' + (selected.length === 1 ? ' – ' + selected[0].value.split(' — ')[0] : selected.length > 1 ? ' – Multiple Services' : '');
-      const body = selected.length ? ['Hello Mai,', '', 'I would like to inquire about the following services:', '', ...selected.map(choice => '- ' + choice.value), '', 'City or general area:', 'Facility or equipment of interest (if known):', 'General questions or preferences:', '', 'Please confirm availability, scope and pricing before work begins.', '', 'Thank you,'].join('\r\n') : 'Select your services to prepare a message.';
-      subjectField.value = subject;
-      bodyField.value = body;
+      const body = selected.length ? ['Hello Mai,', '', 'I would like to inquire about the following services:', '', ...selected.map(choice => '- ' + choice.value), '', 'City or general area:', 'Facility or equipment of interest (if known):', 'General questions or preferences:', ...(selected.some(choice => choice.dataset.key === 'other') ? ['Other service or assistance needed:'] : []), '', 'Please confirm availability, scope and pricing before work begins.', '', 'Thank you,'].join('\r\n') : 'Select your services to prepare a message.';
       button.disabled = selected.length === 0;
       status.textContent = selected.length ? selected.length + (selected.length === 1 ? ' service selected. Review and send from your email app.' : ' services selected. Review and send from your email app.') : 'Select at least one service.';
       return selected.length ? 'mailto:mai@maicarenow.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body) : '';

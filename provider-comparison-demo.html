@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore a fictional example of how MaiCareNow compares care providers based on quality, affordability, evidence and family needs.">
+  <meta name="theme-color" content="#fffdf8">
+  <title>Compare Your Care Options | MaiCareNow</title>
+  <link rel="canonical" href="https://maicarenow.com/provider-comparison-demo.html">
+  <link rel="stylesheet" href="care-planning.css?v=responsive-1">
+  <link rel="stylesheet" href="assets/brand-navigation.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    main {--page-width:70rem;}
+    .comparison-intro {max-width:48rem;}
+    .comparison-intro h1 {color:#214d49;}
+    .demo-note {background:#e6f2ee;border-left:4px solid #20675e;border-radius:.5rem;padding:.9rem 1rem;margin:1.25rem 0;}
+    .demo-note p {margin:0;}
+    .scenario {padding:1.1rem 1.25rem;border:1px solid #d8e2dc;border-radius:.85rem;margin-block:1.5rem;}
+    .scenario h2,.scenario p {margin:0;}
+    .scenario p {margin-top:.5rem;}
+    .cards {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;align-items:stretch;}
+    .provider {background:white;border:1px solid #ceded6;border-radius:1rem;padding:clamp(1rem,2vw,1.4rem);display:flex;flex-direction:column;}
+    .provider h3 {font-family:Georgia,serif;color:#214d49;font-size:1.4rem;line-height:1.2;margin:0;}
+    .kind {color:#4b625c;margin:.2rem 0 .6rem;font-size:.95rem;}
+    .score {display:flex;align-items:baseline;gap:.25rem;color:#214d49;margin:0;}
+    .score strong {font-size:2.5rem;line-height:1.05;}
+    .score small {font-size:.9rem;}
+    .meter {height:.55rem;background:#e1ebe5;border-radius:1rem;overflow:hidden;margin:.7rem 0 1.1rem;}
+    .meter span {display:block;height:100%;background:#20675e;border-radius:1rem;}
+    .provider dl {margin:0;}
+    .provider dt {font-weight:700;color:#214d49;margin-top:.8rem;}
+    .provider dd {margin:0 0 .5rem;}
+    .provider .cost {font-size:1.4rem;font-weight:700;color:#214d49;}
+    .provider details {border-top:1px solid #e0e7e2;margin-top:auto;padding-top:.9rem;}
+    .provider summary {font-weight:700;color:#20675e;cursor:pointer;}
+    .provider details ul {padding-left:1.25rem;margin:.75rem 0 0;}
+    .evidence {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;}
+    .evidence div {border:1px solid #d8e2dc;border-radius:.65rem;padding:1rem;}
+    .evidence strong {color:#214d49;display:block;}
+    .cta {display:inline-block;background:#214d49;color:white;padding:.75rem 1rem;border-radius:.55rem;text-decoration:none;}
+    .cta:hover {background:#173346;}
+    .section-note {color:#435a54;max-width:50rem;}
+    @media(max-width:50rem){.cards{grid-template-columns:1fr;}.evidence{grid-template-columns:1fr;}.provider{padding:1rem;}}
+    @media(min-width:50.01rem) and (max-width:65rem){.cards{gap:.65rem;}.provider{padding:.9rem;}}
+  </style>
+</head>
+<body>
+<main>
+  <a href="start-with-what-you-have.html" class="mcn-brand-nav"><img class="mcn-brand-nav-logo" src="assets/maicarenow-support-logo.webp" alt="" width="48" height="48"><span>Back to Start with What You Have</span></a>
+  <header class="comparison-intro">
+    <h1>Compare your care options</h1>
+    <p class="intro">Look beyond the brochure. See how care options can be compared against your loved one's needs, your budget, and the evidence available.</p>
+  </header>
+  <aside class="demo-note" aria-label="Demonstration notice"><p><strong>Fictional demonstration.</strong> The providers, prices, findings and scores below are invented examples, not actual facilities, verified ratings, quotes or recommendations. No personal information is collected.</p></aside>
+  <section class="scenario" aria-labelledby="scenario-heading">
+    <h2 id="scenario-heading">Example family situation</h2>
+    <p>A family is exploring assisted living for a loved one who needs help with daily routines, values independence and wants to remain near family. Their illustrative monthly budget is $5,000.</p>
+  </section>
+  <section aria-labelledby="compare-heading">
+    <h2 id="compare-heading">Compare three options</h2>
+    <p class="section-note">Example scores are illustrative snapshots, not calculated ratings. Open each evidence note to see what the family would need to confirm before choosing.</p>
+    <div class="cards">
+      <article class="provider">
+        <h3>Example Provider A</h3><p class="kind">Assisted living · fictional</p>
+        <p class="score"><strong>78</strong><small>/ 100 sample score</small></p><div class="meter" aria-hidden="true"><span style="width:78%"></span></div>
+        <dl><dt>Illustrative monthly cost</dt><dd class="cost">$4,600</dd><dt>Quality &amp; oversight</dt><dd>Sample records suggest routine safety reviews; current documentation would need confirmation.</dd><dt>Daily support</dt><dd>Help with daily routines and medication reminders in this scenario.</dd><dt>Family fit</dt><dd>Within the example budget, but farther from family.</dd><dt>Key question</dt><dd>What additional charges apply as support needs change?</dd></dl>
+        <details><summary>Evidence to request</summary><ul><li>Current licensing and inspection records.</li><li>Written fee schedule and add-on charges.</li><li>Staffing coverage and travel time for family visits.</li></ul></details>
+      </article>
+      <article class="provider">
+        <h3>Example Provider B</h3><p class="kind">Assisted living · fictional</p>
+        <p class="score"><strong>86</strong><small>/ 100 sample score</small></p><div class="meter" aria-hidden="true"><span style="width:86%"></span></div>
+        <dl><dt>Illustrative monthly cost</dt><dd class="cost">$5,200</dd><dt>Quality &amp; oversight</dt><dd>Sample records suggest regular training and incident reviews; current documentation would need confirmation.</dd><dt>Daily support</dt><dd>Structured activities and a broader range of daily support in this scenario.</dd><dt>Family fit</dt><dd>Closer to family, but exceeds the example budget.</dd><dt>Key question</dt><dd>Is the extra cost sustainable if care needs increase?</dd></dl>
+        <details><summary>Evidence to request</summary><ul><li>Current licensing, inspections and complaint records.</li><li>Written pricing for the requested level of care.</li><li>Staff coverage, activity schedule and escalation process.</li></ul></details>
+      </article>
+      <article class="provider">
+        <h3>Example Provider C</h3><p class="kind">Assisted living · fictional</p>
+        <p class="score"><strong>72</strong><small>/ 100 sample score</small></p><div class="meter" aria-hidden="true"><span style="width:72%"></span></div>
+        <dl><dt>Illustrative monthly cost</dt><dd class="cost">$3,900</dd><dt>Quality &amp; oversight</dt><dd>Sample documentation is incomplete; important quality questions remain open.</dd><dt>Daily support</dt><dd>Basic daily assistance in this scenario, with fewer optional services.</dd><dt>Family fit</dt><dd>Leaves more budget flexibility, but some desired services are unclear.</dd><dt>Key question</dt><dd>Can the provider meet the current and anticipated needs?</dd></dl>
+        <details><summary>Evidence to request</summary><ul><li>Missing inspection and licensing documentation.</li><li>Written scope of included services.</li><li>Support limitations, staffing and transfer policies.</li></ul></details>
+      </article>
+    </div>
+  </section>
+  <section class="outcome" aria-labelledby="takeaway">
+    <h2 id="takeaway">A higher score is not automatically the right choice</h2>
+    <p>In this example, Provider B has the highest sample score but costs more than the family's budget. Provider C costs less, but important information is missing. A family should weigh the trade-offs, ask questions, visit the providers and verify the details before deciding.</p>
+  </section>
+  <section aria-labelledby="evidence-heading">
+    <h2 id="evidence-heading">What MaiCareNow looks for</h2>
+    <div class="evidence">
+      <div><strong>Quality and oversight</strong> Current licensing, inspection findings, documented complaints and corrective actions.</div>
+      <div><strong>Affordability</strong> Base price, care-related charges, extra fees and likely changes over time.</div>
+      <div><strong>Services and suitability</strong> Support capabilities, daily routines, location, accessibility and family priorities.</div>
+      <div><strong>Evidence and gaps</strong> Current source information, provider answers and items that still need verification.</div>
+    </div>
+    <p class="section-note">MaiCareNow helps families evaluate information; it does not guarantee provider quality or make the family's care decision. Actual comparisons are based on each family's situation and current source information.</p>
+  </section>
+  <section class="outcome" aria-labelledby="help-heading">
+    <h2 id="help-heading">Need help comparing actual care options?</h2>
+    <p>Start with your loved one's needs, available support and budget. We can help you identify questions and evaluate the options.</p>
+    <p><a class="cta" href="contact-mai.html">Contact MaiCareNow</a></p>
+  </section>
+  <nav aria-label="Care planning links"><a href="start-with-what-you-have.html">Return to Start with What You Have</a><a href="index.html">MaiCareNow home</a><a href="integrity-pledge.html">Our Integrity Pledge</a></nav>
+</main>
+</body>
+</html>

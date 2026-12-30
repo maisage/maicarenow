@@ -15,7 +15,6 @@
     .service-request {margin-block:1.5rem; padding:clamp(.85rem,3vw,1.35rem); border:1px solid #cadbd3; border-radius:1rem; background:#f6f8f3;}
     .service-request h2 {margin-top:0;}
     .service-request fieldset {border:0;padding:0;margin:1rem 0;min-width:0;}
-    .service-request legend {font-weight:700;color:#214d49;padding:0;margin-bottom:.55rem;}
     .pick {display:grid;grid-template-columns:auto minmax(0,1fr);gap:.75rem;align-items:start;background:#fff;border:1px solid #d7e3dc;border-radius:.6rem;padding:.8rem;margin-bottom:.55rem;cursor:pointer;}
     .pick input {width:1.25rem;height:1.25rem;accent-color:#20675e;margin:.2rem 0 0;}
     .pick strong,.pick small {display:block;}
@@ -37,21 +36,17 @@
       <h2 id="request-title">Request one or more services</h2>
       <p>Select the services you are interested in. Your email will be prepared with your selections so you can review it and send it to Mai Lindsey.</p>
       <form id="service-form">
-        <fieldset>
-          <legend>Family readiness &amp; follow-up</legend>
+        <fieldset aria-labelledby="request-title">
           <label class="pick"><input type="checkbox" name="service" value="Family care planning / Ready Playbook" data-key="planning"><span><strong>Family Care Planning / Ready Playbook</strong><small>Discuss your family's needs and practical next steps.</small></span></label>
           <label class="pick"><input type="checkbox" name="service" value="Monthly Family Update — $20 per month" data-key="monthly"><span><strong>Monthly Family Update</strong><small>$20 per month</small></span></label>
           <label class="pick"><input type="checkbox" name="service" value="Monthly In-Person Check-In — $80 per month" data-key="monthly-visit"><span><strong>Monthly In-Person Check-In</strong><small>$80 per month · Subject to local availability.</small></span></label>
           <label class="pick"><input type="checkbox" name="service" value="Weekly In-Person Check-In — $70 per visit" data-key="weekly-visit"><span><strong>Weekly In-Person Check-In</strong><small>$70 per visit with weekly scheduling · Subject to local availability.</small></span></label>
           <label class="pick"><input type="checkbox" name="service" value="Annual Roadmap Review — $100 when booked" data-key="roadmap"><span><strong>Annual Roadmap Review</strong><small>$100 when booked</small></span></label>
-        </fieldset>
-        <fieldset>
-          <legend>Independent provider verification &amp; equipment</legend>
           <label class="pick"><input type="checkbox" name="service" value="Direct Facility Verification — $75 per facility" data-key="direct"><span><strong>Direct Facility Verification</strong><small>$75 per facility · Current records, written prices and service details requested directly from the facility.</small></span></label>
           <label class="pick"><input type="checkbox" name="service" value="On-Site Facility Verification — starting at $150 per facility" data-key="onsite"><span><strong>On-Site Facility Verification</strong><small>Starting at $150 per facility · Arranged visit to review available documents and request permitted copies. Houston and Austin pilot; travel and scope confirmed first.</small></span></label>
           <label class="pick"><input type="checkbox" name="service" value="Equipment Research &amp; Sourcing — quote requested" data-key="equipment"><span><strong>Equipment Research &amp; Sourcing</strong><small>Quote before work begins · Find and compare equipment, suppliers, costs, purchase or rental options and potential coverage or assistance. Not a prescription or equipment sale.</small></span></label>
+          <label class="pick"><input type="checkbox" name="service" value="Other" data-key="other"><span><strong>Other</strong><small>Tell us what you need in your email.</small></span></label>
         </fieldset>
-        <label class="pick"><input type="checkbox" name="service" value="Other" data-key="other"><span><strong>Other</strong><small>Tell us what you need in your email.</small></span></label>
         <p class="details-note">This is a request, not a booking or charge. We confirm the scope, availability and fees before work begins. Please do not include medical records, payment details or sensitive personal information in your first email.</p>
         <button class="request-button" id="open-request" type="submit" disabled>Open email to MaiCareNow</button>
         <p id="selection-status" class="details-note" aria-live="polite">Select at least one service.</p>
